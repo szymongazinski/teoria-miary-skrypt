@@ -614,3 +614,51 @@ W rozdziale 5 numeracja sekcji i poszczególnych rodzajów elementów
 zaczyna się od nowa. Zachowano etykiety odsyłaczy, treść matematyczną,
 kolejność tematów i granice wykładów. Powyższe historyczne opisy
 transkrypcji odnoszą się do numeracji obowiązującej przed podziałem.
+
+## Wykład 13 – 2026-11-26
+
+W katalogu `2026-11-26/` zachowano dziewięć oryginalnych fotografii
+IMG_7237–IMG_7245 i plik `Screenshot 2026-11-26 at 20.38.32.PNG`.
+
+- Notatka zawiera sformułowanie i dowód twierdzenia Lebesgue'a
+  o zbieżności zdominowanej. Zgodnie z ustaloną przez użytkownika
+  chronologią wykład zaczyna się od tej notatki, przed materiałem
+  z fotografii. Zakończenie tego dowodu jest widoczne u góry IMG_7237;
+  wspólny fragment zapisano raz, a dalej zachowano kolejność zdjęć.
+- `IMG_7237.jpeg` i `IMG_7238.jpeg` - przykład nx/(1+n^2*x^2),
+  brak zbieżności jednostajnej na [0,1] i całkowalna dominanta
+  pozwalająca otrzymać granicę całek równą zero.
+- `IMG_7239.jpeg` i `IMG_7240.jpeg` - rozwinięcie x/(e^x-1)
+  w szereg funkcji nieujemnych, zamiana całki z sumą, całkowanie
+  przez części i wynik pi^2/6. Dalej pierwszy lemat Borela–Cantellego.
+- `IMG_7241.jpeg` - dowód lematu przez funkcję N liczącą liczbę
+  zbiorów A_n zawierających dany punkt.
+- `IMG_7242.jpeg` - przypomnienie zbieżności jednostajnej, punktowej
+  i prawie wszędzie.
+- `IMG_7243.jpeg` - wędrujące przedziały dyadyczne, tym razem
+  numerowane od zera z A_0=[0,1), i rysunki.
+- `IMG_7244.jpeg` i `IMG_7245.jpeg` - definicja zbieżności według miary,
+  skończoność wartości, brak implikacji w obie strony ze zbieżnością
+  prawie wszędzie oraz implikacja ze zbieżności jednostajnej.
+
+### Doprecyzowania matematyczne
+
+- Skończoność całek w dowodzie zbieżności zdominowanej uzasadniono
+  dominacją modułów; zastępuje to skrót „BO TAK” w notatce. Warunki
+  prawie wszędzie zebrano na wspólnym zbiorze miary pełnej.
+- Użyto nazwy „zbieżność zdominowana” oraz podano nazwę „ograniczona
+  przez funkcję całkowalną” odpowiadającą sformułowaniu notatki.
+- Funkcja dominująca (1/2)*1_[0,1] dotyczy obcięcia f_n do [0,1],
+  nie całej funkcji na R. Osobno rozpatrzono granicę w x=0.
+- Rozwinięcie geometryczne zapisano dla x>0; wartość w zerze jest
+  obojętna dla całki. Klasyczna suma 1/k^2=pi^2/6 jest użyta tak
+  jak na tablicy, bez dopisywania jej dowodu.
+- W dowodzie Borela–Cantellego uzasadniono, że zbiór {N=+infinity}
+  ma miarę zero, z nierówności m*1_{N=+infinity} <= N.
+- Nowy wariant przedziałów ma indeksy n=2^k-1+i, k>=0, i zawiera
+  A_0=[0,1). Nie zmieniono poprzedniego przykładu na [0,1] z wykładu 12.
+- Doprecyzowano wybór skończonych reprezentantów przy definiowaniu
+  różnicy funkcji skończonych prawie wszędzie. Dla x/n zbiory błędu
+  mają miarę nieskończoną. Dodano krótkie uzasadnienie implikacji
+  ze zbieżności jednostajnej, zaznaczonej na IMG_7245.
+- Rysunki podziałów i funkcji x/n odtworzono w osobnych źródłach TikZ.

@@ -73,7 +73,8 @@ Buduj przez `kompiluj.ps1`, aby zaktualizować oba pliki.
 - Rozdział 5 „Całka Lebesgue'a - własności”: własności całki funkcji
   całkowalnej, całka po zbiorze miary zero, równość prawie wszędzie,
   przykłady miar, związek z całką Riemanna, całka a granica,
-  całkowanie szeregów i lemat Fatou (sekcje 5.1–5.9).
+  całkowanie szeregów, lemat Fatou, zbieżność zdominowana, pierwszy
+  lemat Borela–Cantellego i zbieżność według miary (sekcje 5.1–5.13).
 
 Podział obowiązuje w obu wariantach. Wykład 1 obejmuje także początek
 rozdziału 1; Wykład 2 zaczyna się przy własnościach sigma-ciał.
@@ -111,6 +112,9 @@ Wykład 12 obejmuje sekcje 5.6–5.9: całkę a granicę, dowód twierdzenia
 o zbieżności monotonicznej, całkowanie szeregów funkcji nieujemnych,
 zamianę kolejności sumowania i lemat Fatou z przykładami.
 W powtórzonych zdjęciach tablicy przyjęto późniejsze poprawki.
+Wykład 13 obejmuje sekcje 5.10–5.13: twierdzenie o zbieżności
+zdominowanej z dowodem i przykładami, całkowanie szeregu, pierwszy
+lemat Borela–Cantellego oraz zbieżność według miary z kontrprzykładami.
 
 ## Podział na wykłady
 

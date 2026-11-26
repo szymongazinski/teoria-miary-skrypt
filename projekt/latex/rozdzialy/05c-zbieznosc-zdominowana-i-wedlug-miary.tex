@@ -1,0 +1,336 @@
+\clearpage
+\poczatekwykladu{13}
+
+\section{Twierdzenie o zbieżności zdominowanej}
+\label{sec:zbieznosc-zdominowana}
+
+Pracujemy na przestrzeni z miarą $(X,\mathcal F,\mu)$.
+
+\begin{twierdzenie}[Lebesgue'a o zbieżności zdominowanej]
+\label{tw:zbieznosc-zdominowana}
+Niech $f_n$ i $f$ będą funkcjami mierzalnymi oraz niech
+$f_n\to f$ $\mu$-prawie wszędzie. Załóżmy, że istnieje
+całkowalna funkcja $g\colon X\to[0,+\infty)$ taka, że dla każdego $n$
+\[
+  |f_n|\leq g\qquad\mu\text{-prawie wszędzie}.
+\]
+Wtedy funkcje $f_n$ i $f$ są całkowalne oraz
+\begin{equation}
+  \lim_{n\to\infty}\int_X f_n\,d\mu=\int_X f\,d\mu.
+  \label{eq:zbieznosc-zdominowana}
+\end{equation}
+Twierdzenie nazywa się także twierdzeniem o zbieżności ograniczonej
+przez funkcję całkowalną.
+\end{twierdzenie}
+
+\begin{proof}
+Wybieramy wspólny mierzalny zbiór miary pełnej, na którym zachodzą
+zbieżność i wszystkie nierówności $|f_n|\leq g$.
+Przechodząc do granicy w tych nierównościach, dostajemy
+$|f|\leq g$ prawie wszędzie. Monotoniczność całki daje
+\[
+  \int_X|f_n|\,d\mu\leq\int_X g\,d\mu<+\infty,
+  \qquad
+  \int_X|f|\,d\mu\leq\int_X g\,d\mu<+\infty.
+\]
+Zatem wszystkie rozważane całki są określone i skończone.
+Możemy wyzerować funkcje na wspólnym zbiorze wyjątkowym,
+bez zmiany całek. Dalej zakładamy więc, że zbieżność oraz
+dominacja zachodzą wszędzie i wszystkie wartości są skończone.
+
+Funkcje $g+f_n$ i $g-f_n$ są mierzalne, nieujemne i zbiegają
+odpowiednio do $g+f$ i $g-f$. Stosujemy do nich
+lemat Fatou~\ref{lem:fatou}. Dla sum otrzymujemy
+\begin{align*}
+  \int_X g\,d\mu+\int_X f\,d\mu
+  &=\int_X(g+f)\,d\mu\\
+  &\leq\liminf_{n\to\infty}\int_X(g+f_n)\,d\mu\\
+  &=\int_X g\,d\mu+\liminf_{n\to\infty}\int_X f_n\,d\mu.
+\end{align*}
+Dla różnic analogicznie mamy
+\begin{align*}
+  \int_X g\,d\mu-\int_X f\,d\mu
+  &=\int_X(g-f)\,d\mu\\
+  &\leq\liminf_{n\to\infty}\int_X(g-f_n)\,d\mu\\
+  &=\int_X g\,d\mu-\limsup_{n\to\infty}\int_X f_n\,d\mu.
+\end{align*}
+W ostatnim kroku korzystamy z tożsamości
+$\liminf(-a_n)=-\limsup a_n$. Ponieważ $\int_X g\,d\mu$ jest
+skończona, możemy ją odjąć. Otrzymujemy
+\[
+  \limsup_{n\to\infty}\int_X f_n\,d\mu
+  \leq\int_X f\,d\mu
+  \leq\liminf_{n\to\infty}\int_X f_n\,d\mu.
+\]
+Granica dolna ciągu nie przekracza jego granicy górnej, więc
+wszystkie trzy wielkości są równe. To dowodzi
+\eqref{eq:zbieznosc-zdominowana}.
+\end{proof}
+
+\section{Zastosowania twierdzeń granicznych}
+\label{sec:przyklady-twierdzen-granicznych}
+
+\begin{przyklad}[Zbieżność całek bez zbieżności jednostajnej]
+\label{prz:nx-przez-jeden-plus-n2x2}
+Na $(\R,\mathcal L,\lambda)$ rozważmy
+\[
+  f_n(x)=\frac{nx}{1+n^2x^2}.
+\]
+Dla $x=0$ mamy $f_n(0)=0$, a dla $x\ne0$
+\[
+  f_n(x)=\frac{x}{1/n+nx^2}\longrightarrow0.
+\]
+Badamy granicę całek po $[0,1]$. Pochodna ma postać
+\[
+  f_n'(x)=\frac{n-n^3x^2}{(1+n^2x^2)^2}.
+\]
+Na $[0,1]$ maksimum jest osiągane w $x=1/n$ i wynosi
+$f_n(1/n)=1/2$. W szczególności
+\[
+  \sup_{x\in[0,1]}|f_n(x)-0|=\frac12,
+\]
+więc zbieżność na tym odcinku nie jest jednostajna.
+Mimo to istnieje wspólna całkowalna funkcja dominująca.
+Z nierówności $(nx-1)^2\geq0$ wynika
+$2nx\leq1+n^2x^2$, a zatem dla $x\in[0,1]$
+\[
+  0\leq f_n(x)\leq\frac12.
+\]
+Niech $g=\tfrac12\mathbf{1}_{[0,1]}$. Wówczas
+\[
+  |f_n\mathbf{1}_{[0,1]}|\leq g,
+  \qquad \int_\R g\,d\lambda=\frac12<+\infty.
+\]
+Twierdzenie~\ref{tw:zbieznosc-zdominowana} daje
+\begin{equation}
+  \lim_{n\to\infty}\int_0^1\frac{nx}{1+n^2x^2}\,dx
+  =\int_0^1 0\,dx=0.
+  \label{eq:granica-calk-nx}
+\end{equation}
+Dominację stosujemy do funkcji obciętych do $[0,1]$.
+\end{przyklad}
+
+\begin{przyklad}[Całkowanie rozwinięcia w szereg]
+\label{prz:calka-x-przez-ex-minus-jeden}
+Obliczymy całkę
+\[
+  \int_0^{+\infty}\frac{x}{e^x-1}\,dx.
+\]
+Dla $x>0$ mamy $0<e^{-x}<1$, więc ze wzoru na szereg geometryczny
+wynika
+\[
+  \frac{1}{e^x-1}
+  =e^{-x}\frac{1}{1-e^{-x}}
+  =e^{-x}\sum_{k=0}^\infty e^{-kx}
+  =\sum_{k=1}^\infty e^{-kx}.
+\]
+Mnożąc przez $x$, otrzymujemy szereg funkcji nieujemnych
+\[
+  \frac{x}{e^x-1}=\sum_{k=1}^\infty xe^{-kx}.
+\]
+W punkcie $0$ wartość funkcji podcałkowej można określić dowolnie;
+nie wpływa to na całkę Lebesgue'a. Z twierdzenia
+\ref{tw:calkowanie-szeregow-nieujemnych}, równoważnie ze zbieżności
+monotonicznej sum częściowych, dostajemy
+\begin{equation}
+  \int_0^{+\infty}\frac{x}{e^x-1}\,dx
+  =\sum_{k=1}^\infty\int_0^{+\infty}xe^{-kx}\,dx.
+  \label{eq:calka-x-przez-ex-szereg}
+\end{equation}
+Dla $k\geq1$ całkowanie przez części daje
+\[
+  \int xe^{-kx}\,dx
+  =-\frac{xe^{-kx}}{k}-\frac{e^{-kx}}{k^2}+C.
+\]
+Ponieważ $xe^{-kx}\to0$ i $e^{-kx}\to0$ dla $x\to+\infty$, mamy
+\[
+  \int_0^{+\infty}xe^{-kx}\,dx=\frac1{k^2}.
+\]
+Korzystając z klasycznej wartości szeregu
+$\sum_{k=1}^\infty k^{-2}=\pi^2/6$, kończymy rachunek:
+\begin{equation}
+  \int_0^{+\infty}\frac{x}{e^x-1}\,dx=\frac{\pi^2}{6}.
+  \label{eq:calka-x-przez-ex-wartosc}
+\end{equation}
+\end{przyklad}
+
+\section{Pierwszy lemat Borela--Cantellego}
+\label{sec:borel-cantelli-pierwszy}
+
+\begin{lemat}[Borela--Cantellego, pierwszy]
+\label{lem:borel-cantelli-pierwszy}
+Niech $A_n\in\mathcal F$. Jeżeli
+$\sum_{n=1}^\infty\mu(A_n)<+\infty$, to
+\begin{equation}
+  \mu\left(\limsup_{n\to\infty}A_n\right)=0.
+  \label{eq:borel-cantelli-pierwszy}
+\end{equation}
+Inaczej mówiąc, prawie każdy punkt $X$ należy tylko do skończenie
+wielu zbiorów $A_n$.
+\end{lemat}
+
+\begin{proof}
+Niech
+\[
+  N(x)=\sum_{n=1}^\infty\mathbf{1}_{A_n}(x).
+\]
+Funkcja $N$ jest mierzalna i nieujemna. Jej wartość to liczba zbiorów
+$A_n$, do których należy $x$, z dopuszczeniem wartości $+\infty$.
+Twierdzenie~\ref{tw:calkowanie-szeregow-nieujemnych} daje
+\[
+  \int_X N\,d\mu
+  =\sum_{n=1}^\infty\int_X\mathbf{1}_{A_n}\,d\mu
+  =\sum_{n=1}^\infty\mu(A_n)<+\infty.
+\]
+Zatem $N$ jest całkowalna i skończona prawie wszędzie.
+Istotnie, dla $B=\{x:N(x)=+\infty\}$ i każdego $m\geq1$ zachodzi
+$m\mathbf{1}_B\leq N$, skąd
+\[
+  m\mu(B)\leq\int_X N\,d\mu<+\infty.
+\]
+Ponieważ prawa strona nie zależy od $m$, otrzymujemy $\mu(B)=0$.
+Z definicji granicy górnej zbiorów
+\[
+  B=\{x:x\in A_n\text{ dla nieskończenie wielu }n\}
+   =\limsup_{n\to\infty}A_n.
+\]
+To dowodzi tezy.
+\end{proof}
+
+\section{Zbieżność ciągu funkcji według miary}
+\label{sec:zbieznosc-wedlug-miary}
+
+Przypomnijmy trzy rozważane rodzaje zbieżności funkcji:
+\begin{enumerate}
+  \item \emph{Zbieżność jednostajna} $f_n\rightrightarrows f$ oznacza
+    \[
+      \lim_{n\to\infty}\sup_{x\in X}|f_n(x)-f(x)|=0.
+    \]
+    Równoważnie, dla każdego $\varepsilon>0$ istnieje $n_0$ takie,
+    że dla wszystkich $n\geq n_0$ i $x\in X$ mamy
+    $|f_n(x)-f(x)|<\varepsilon$.
+  \item \emph{Zbieżność punktowa} $f_n\to f$ oznacza
+    $\lim_{n\to\infty}f_n(x)=f(x)$ dla każdego $x\in X$.
+  \item \emph{Zbieżność prawie wszędzie} oznacza, że istnieje
+    mierzalny $E\subseteq X$ z $\mu(X\setminus E)=0$, na którym
+    $f_n(x)\to f(x)$ w każdym punkcie.
+\end{enumerate}
+W definicjach wykorzystujących różnicę wartości zakładamy, że
+funkcje mają wartości rzeczywiste; dla funkcji skończonych prawie
+wszędzie można wybrać ich rzeczywiste reprezentanty po wyzerowaniu
+na wspólnym mierzalnym zbiorze miary zero.
+
+\begin{przyklad}[Powrót do wędrujących przedziałów]
+\label{prz:dyadyczne-przedzialy-wedlug-miary}
+Wracamy do konstrukcji z przykładu~\ref{prz:wedrujace-przedzialy-dyadyczne}.
+Tym razem na $[0,1)$ numerujemy funkcje od $n=0$ i zaczynamy
+od całego przedziału. Niech
+\[
+  S_k=\sum_{j=0}^{k-1}2^j=2^k-1\quad(k\geq0),
+\]
+gdzie $S_0=0$. Dla $n=S_k+i$, $0\leq i<2^k$, kładziemy
+\begin{equation}
+  A_n=\left[\frac{i}{2^k},\frac{i+1}{2^k}\right),
+  \qquad f_n=\mathbf{1}_{A_n}.
+  \label{eq:dyadyczne-przedzialy-od-zera}
+\end{equation}
+Początek ciągu zbiorów to
+\begin{align*}
+  A_0&=[0,1),\\
+  A_1&=[0,1/2),&A_2&=[1/2,1),\\
+  A_3&=[0,1/4),&A_4&=[1/4,1/2),\\
+  A_5&=[1/2,3/4),&A_6&=[3/4,1).
+\end{align*}
+W każdym bloku $S_k\leq n<S_{k+1}$ przedział $[0,1)$ jest
+podzielony na $2^k$ rozłącznych części. Każdy punkt należy
+do dokładnie jednej z nich. Wobec tego dla każdego $x\in[0,1)$
+wartości $f_n(x)$ są równe $1$ nieskończenie wiele razy i równe
+$0$ nieskończenie wiele razy. Ciąg nie zbiega punktowo do zera
+w żadnym punkcie, a więc także nie zbiega do zera prawie wszędzie.
+
+Jednocześnie $\lambda(A_n)=2^{-k}\to0$ dla $n\to\infty$.
+Obszar, na którym $f_n$ różni się od zera, staje się coraz mniejszy.
+To prowadzi do kolejnego pojęcia zbieżności.
+Rysunek~\ref{fig:dyadyczne-przedzialy-punkt-x} pokazuje podział
+oraz wybrane wykresy ciągu.
+\end{przyklad}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.95\textwidth]{dyadyczne-przedzialy-punkt-x.pdf}
+  \caption{Wędrujące przedziały: podział na ćwiartki oraz wykresy $f_0$, $f_1$ i $f_4$. Dla zaznaczonego $x$ w każdym bloku dokładnie jedna funkcja przyjmuje wartość $1$.}
+  \label{fig:dyadyczne-przedzialy-punkt-x}
+\end{figure}
+
+\begin{definicja}[Zbieżność według miary]
+\label{def:zbieznosc-wedlug-miary}
+Ciąg mierzalnych funkcji rzeczywistych $(f_n)$ zbiega do mierzalnej
+funkcji rzeczywistej $f$ \emph{według miary} $\mu$, jeżeli
+\begin{equation}
+  \text{dla każdego }\varepsilon>0\qquad
+  \lim_{n\to\infty}\mu\bigl(\{x\in X:|f_n(x)-f(x)|\geq\varepsilon\}\bigr)=0.
+  \label{eq:zbieznosc-wedlug-miary}
+\end{equation}
+Piszemy $f_n\xrightarrow{\mu}f$.
+\end{definicja}
+
+\begin{uwaga}
+\label{uw:skonczone-reprezentanty-zbieznosc-miara}
+Skończoność wartości zapobiega pojawieniu się nieokreślonej różnicy
+$+\infty-(+\infty)$. Funkcje mogą być nieograniczone, a warunek
+skończoności prawie wszędzie wystarcza po wyborze reprezentantów
+opisanym wyżej. Taka zmiana nie wpływa na miary zbiorów
+w~\eqref{eq:zbieznosc-wedlug-miary}.
+\end{uwaga}
+
+\begin{uwaga}[Zbieżność według miary nie implikuje zbieżności prawie wszędzie]
+\label{uw:miara-nie-implikuje-prawie-wszedzie}
+Dla ciągu z przykładu~\ref{prz:dyadyczne-przedzialy-wedlug-miary}
+i $0<\varepsilon\leq1$ mamy
+\[
+  \{x:|f_n(x)-0|\geq\varepsilon\}=A_n,
+\]
+więc miara tego zbioru dąży do zera. Dla $\varepsilon>1$ zbiór
+jest pusty. Zatem $f_n\xrightarrow{\lambda}0$, choć
+$f_n$ nie zbiega do zera prawie wszędzie.
+\end{uwaga}
+
+\clearpage
+\begin{przyklad}[Zbieżność wszędzie bez zbieżności według miary]
+\label{prz:x-przez-n-zbieznosc-miara}
+Na $(\R,\mathcal L,\lambda)$ niech $f_n(x)=x/n$ i $f\equiv0$.
+Dla każdego $x\in\R$ zachodzi $f_n(x)\to0$.
+Ustalmy jednak $\varepsilon>0$. Wówczas
+\[
+  \{x:|f_n(x)-f(x)|\geq\varepsilon\}
+  =\{x:|x|\geq n\varepsilon\}
+  =(-\infty,-n\varepsilon]\cup[n\varepsilon,+\infty).
+\]
+Miara tego zbioru jest równa $+\infty$ dla każdego $n$.
+Stąd $f_n$ nie zbiega do zera według miary Lebesgue'a.
+W szczególności zbieżność prawie wszędzie nie implikuje zbieżności
+według miary na dowolnej przestrzeni z miarą. Zjawisko obrazuje
+rysunek~\ref{fig:x-przez-n-zbieznosc-miara}.
+\end{przyklad}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.82\textwidth]{x-przez-n-zbieznosc-miara.pdf}
+  \caption{Proste $y=x/n$ zbliżają się punktowo do osi poziomej. Poza przedziałem $(-n\varepsilon,n\varepsilon)$ ich odległość od zera jest co najmniej $\varepsilon$.}
+  \label{fig:x-przez-n-zbieznosc-miara}
+\end{figure}
+
+\begin{fakt}
+\label{fakt:jednostajna-implikuje-wedlug-miary}
+Zbieżność jednostajna implikuje zbieżność według miary.
+\end{fakt}
+
+\begin{proof}
+Ustalmy $\varepsilon>0$. Jeżeli $f_n\rightrightarrows f$, to
+istnieje $n_0$ takie, że dla każdego $n\geq n_0$ i każdego $x\in X$
+zachodzi $|f_n(x)-f(x)|<\varepsilon$. Zatem od tego miejsca
+\[
+  \{x:|f_n(x)-f(x)|\geq\varepsilon\}=\varnothing,
+\]
+a jego miara jest równa zero. Nie wymaga to założenia $\mu(X)<+\infty$.
+\end{proof}
