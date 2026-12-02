@@ -1,0 +1,311 @@
+\clearpage
+\poczatekwykladu{14}
+
+\section{Własności zbieżności według miary}
+\label{sec:wlasnosci-zbieznosci-wedlug-miary}
+
+Pracujemy na przestrzeni z miarą $(X,\mathcal F,\mu)$.
+W tej części wszystkie rozważane funkcje są mierzalne i mają
+wartości rzeczywiste. Dla $\varepsilon>0$ oznaczamy
+\begin{equation}
+  E_{n,\varepsilon}
+  =\{x\in X:|f_n(x)-f(x)|\geq\varepsilon\}.
+  \label{eq:zbiory-bledu-zbieznosci-miara}
+\end{equation}
+Zbiory te są mierzalne: funkcja $f_n-f$ jest mierzalna,
+moduł jest funkcją ciągłą, a więc borelowską, i
+$E_{n,\varepsilon}=|f_n-f|^{-1}([\varepsilon,+\infty))$.
+
+\begin{fakt}[Równoważny warunek zbieżności]
+\label{fakt:diagonalny-warunek-zbieznosci-miara}
+Zbieżność $f_n\xrightarrow{\mu}f$ jest równoważna warunkowi
+\begin{equation}
+  \forall\varepsilon>0\ \exists n_0\ \forall n\geq n_0
+  \qquad \mu(E_{n,\varepsilon})<\varepsilon.
+  \label{eq:diagonalny-warunek-zbieznosci-miara}
+\end{equation}
+\end{fakt}
+
+\begin{proof}
+Jeżeli $f_n\xrightarrow{\mu}f$, to dla ustalonego $\varepsilon>0$
+liczby $\mu(E_{n,\varepsilon})$ dążą do zera, więc od pewnego
+miejsca są mniejsze od $\varepsilon$.
+
+Odwrotnie, załóżmy~\eqref{eq:diagonalny-warunek-zbieznosci-miara}.
+Ustalmy próg $\varepsilon>0$ oraz dowolną liczbę $\delta>0$.
+Jeżeli $\varepsilon\leq\delta$, dobieramy $n_0$ tak, aby dla
+$n\geq n_0$ zachodziło
+\[
+  \mu(E_{n,\varepsilon})<\varepsilon\leq\delta.
+\]
+Jeżeli $\delta<\varepsilon$, dobieramy $n_0$ do progu $\delta$.
+Wtedy $E_{n,\varepsilon}\subseteq E_{n,\delta}$, ponieważ
+\[
+  |f_n(x)-f(x)|\geq\varepsilon
+  \ \Longrightarrow\ |f_n(x)-f(x)|\geq\delta.
+\]
+Zatem dla $n\geq n_0$ mamy
+\[
+  \mu(E_{n,\varepsilon})\leq\mu(E_{n,\delta})<\delta.
+\]
+W obu przypadkach otrzymaliśmy warunek
+$\mu(E_{n,\varepsilon})\to0$.
+\end{proof}
+
+\begin{twierdzenie}[Jednoznaczność granicy prawie wszędzie]
+\label{tw:jednoznacznosc-granicy-wedlug-miary}
+Jeżeli $f_n\xrightarrow{\mu}f$ oraz $f_n\xrightarrow{\mu}g$,
+to $f=g$ $\mu$-prawie wszędzie.
+\end{twierdzenie}
+
+\begin{proof}
+Ustalmy $\varepsilon>0$. Nierówność trójkąta daje
+\[
+  |f(x)-g(x)|\leq|f(x)-f_n(x)|+|f_n(x)-g(x)|.
+\]
+Jeżeli lewa strona jest co najmniej równa $\varepsilon$,
+to przynajmniej jeden ze składników po prawej stronie jest
+co najmniej równy $\varepsilon/2$. Stąd
+\begin{align*}
+  \mu(\{|f-g|\geq\varepsilon\})
+  &\leq\mu(\{|f-f_n|\geq\varepsilon/2\})
+       +\mu(\{|f_n-g|\geq\varepsilon/2\}).
+\end{align*}
+Dla dowolnego $\delta>0$ pierwszy składnik jest mniejszy od
+$\delta/2$ dla $n\geq n_1$, a drugi dla $n\geq n_2$.
+Wybierając $n\geq\max\{n_1,n_2\}$, dostajemy
+\[
+  \mu(\{|f-g|\geq\varepsilon\})<\delta.
+\]
+Z dowolności $\delta$ wynika, że
+$\mu(\{|f-g|\geq\varepsilon\})=0$.
+Ponadto
+\[
+  \{x:f(x)\ne g(x)\}
+  =\{|f-g|>0\}
+  =\bigcup_{j=1}^\infty\{|f-g|\geq1/j\}.
+\]
+Przeliczalna podaddytywność miary daje więc
+\[
+  \mu(\{f\ne g\})
+  \leq\sum_{j=1}^\infty\mu(\{|f-g|\geq1/j\})=0.
+\]
+\end{proof}
+
+\begin{twierdzenie}[Podciąg ciągu zbieżnego według miary]
+\label{tw:podciag-zbieznosci-wedlug-miary}
+Jeżeli $f_n\xrightarrow{\mu}f$, to dla każdego ściśle rosnącego
+ciągu liczb naturalnych $(n_k)$ zachodzi
+$f_{n_k}\xrightarrow{\mu}f$.
+\end{twierdzenie}
+
+\begin{proof}
+Dla każdego $\varepsilon>0$ ciąg liczbowy
+$\mu(E_{n,\varepsilon})$ dąży do zera. Każdy jego podciąg,
+w szczególności $\mu(E_{n_k,\varepsilon})$, ma tę samą granicę.
+Jest to dokładnie warunek $f_{n_k}\xrightarrow{\mu}f$.
+\end{proof}
+
+\begin{twierdzenie}[Zbieżność sum]
+\label{tw:suma-zbieznosc-wedlug-miary}
+Jeżeli $f_n\xrightarrow{\mu}f$ oraz $g_n\xrightarrow{\mu}g$,
+to $f_n+g_n\xrightarrow{\mu}f+g$.
+\end{twierdzenie}
+
+\begin{proof}
+Ustalmy $\varepsilon>0$. Ponieważ
+\[
+  |(f_n+g_n)-(f+g)|\leq|f_n-f|+|g_n-g|,
+\]
+otrzymujemy zawieranie
+\begin{align*}
+  \{|(f_n+g_n)-(f+g)|\geq\varepsilon\}
+  \subseteq{}&\{|f_n-f|\geq\varepsilon/2\}\\
+             &{}\cup\{|g_n-g|\geq\varepsilon/2\}.
+\end{align*}
+Zatem
+\begin{align*}
+  \mu(\{|(f_n+g_n)-(f+g)|\geq\varepsilon\})
+  &\leq\mu(\{|f_n-f|\geq\varepsilon/2\})\\
+  &\quad+\mu(\{|g_n-g|\geq\varepsilon/2\})
+  \longrightarrow0.
+\end{align*}
+\end{proof}
+
+\section{Zbieżność iloczynów: kontrprzykład}
+\label{sec:iloczyn-zbieznosc-miara-kontrprzyklad}
+
+\begin{przyklad}
+\label{prz:iloczyn-nie-zachowuje-zbieznosci-miara}
+Iloczyn może nie zachowywać zbieżności według miary.
+Na $(\R,\mathcal B(\R),\lambda)$ rozważmy
+\[
+  f_n(x)=g_n(x)=x+\frac1n,
+  \qquad f(x)=g(x)=x.
+\]
+Mamy $|f_n(x)-f(x)|=1/n$ dla każdego $x\in\R$, więc
+$f_n\rightrightarrows f$ i $g_n\rightrightarrows g$.
+Na mocy faktu~\ref{fakt:jednostajna-implikuje-wedlug-miary}
+oba ciągi zbiegają też według miary.
+
+Tymczasem
+\[
+  f_n(x)g_n(x)=x^2+\frac{2x}{n}+\frac1{n^2},
+  \qquad f(x)g(x)=x^2,
+\]
+a zatem
+\[
+  |f_n(x)g_n(x)-f(x)g(x)|
+  =\left|\frac{2x}{n}+\frac1{n^2}\right|.
+\]
+Dla ustalonego $\varepsilon>0$ nierówność
+$|2x/n+1/n^2|\geq\varepsilon$ jest równoważna alternatywie
+\[
+  x\geq\frac{n\varepsilon}{2}-\frac1{2n}
+  \quad\text{lub}\quad
+  x\leq-\frac{n\varepsilon}{2}-\frac1{2n}.
+\]
+Już pierwsza z tych półprostych ma miarę nieskończoną. Wobec tego
+\begin{equation}
+  \lambda\bigl(\{|f_ng_n-fg|\geq\varepsilon\}\bigr)
+  =+\infty\qquad\text{dla każdego }n.
+  \label{eq:iloczyn-blad-miara-nieskonczona}
+\end{equation}
+Stąd $f_ng_n$ nie zbiega według miary do $fg$, mimo że oba
+czynniki zbiegają nawet jednostajnie. Sytuację przedstawia
+rysunek~\ref{fig:iloczyn-zbieznosc-miara-kontrprzyklad}.
+\end{przyklad}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.93\textwidth]{iloczyn-zbieznosc-miara-kontrprzyklad.pdf}
+  \caption{Funkcje $x+1/n$ zbiegają jednostajnie do $x$. Błąd ich iloczynów to moduł funkcji afinicznej; dla każdego $n$ przekracza ustalony próg na półprostych o nieskończonej mierze.}
+  \label{fig:iloczyn-zbieznosc-miara-kontrprzyklad}
+\end{figure}
+
+\section{Ciągi podstawowe według miary}
+\label{sec:ciagi-podstawowe-wedlug-miary}
+
+\begin{definicja}[Ciąg podstawowy według miary]
+\label{def:ciag-podstawowy-wedlug-miary}
+Ciąg $(f_n)$ nazywamy \emph{podstawowym według miary}
+(spełniającym warunek Cauchy'ego według miary), jeżeli
+\begin{equation}
+  \begin{gathered}
+    \forall\varepsilon>0\ \forall\delta>0\ \exists n_0\,
+    \forall n,m\geq n_0\\
+    \mu\bigl(\{x\in X:|f_n(x)-f_m(x)|\geq\varepsilon\}\bigr)<\delta.
+  \end{gathered}
+  \label{eq:ciag-podstawowy-wedlug-miary}
+\end{equation}
+Inaczej mówiąc, dla każdego $\varepsilon>0$
+\[
+  \lim_{n,m\to\infty}\mu(\{|f_n-f_m|\geq\varepsilon\})=0.
+\]
+\end{definicja}
+
+\begin{twierdzenie}
+\label{tw:zbieznosc-miara-implikuje-podstawowosc}
+Każdy ciąg zbieżny według miary jest podstawowy według miary.
+\end{twierdzenie}
+
+\begin{proof}
+Niech $f_n\xrightarrow{\mu}f$. Ustalmy $\varepsilon,\delta>0$.
+Z nierówności $|f_n-f_m|\leq|f_n-f|+|f_m-f|$ wynika
+\[
+  \mu(\{|f_n-f_m|\geq\varepsilon\})
+  \leq\mu(\{|f_n-f|\geq\varepsilon/2\})
+      +\mu(\{|f_m-f|\geq\varepsilon/2\}).
+\]
+Istnieje $n_0$ takie, że dla wszystkich $n,m\geq n_0$
+każdy ze składników po prawej stronie jest mniejszy od
+$\delta/2$. Ich suma jest więc mniejsza od $\delta$.
+\end{proof}
+
+\clearpage
+\section{Zbieżność prawie wszędzie i według miary}
+\label{sec:prawie-wszedzie-a-wedlug-miary}
+
+\begin{twierdzenie}[Przestrzeń o skończonej mierze]
+\label{tw:skonczona-miara-pw-implikuje-miara}
+Jeżeli $\mu(X)<+\infty$ oraz $f_n\to f$ $\mu$-prawie wszędzie,
+to $f_n\xrightarrow{\mu}f$.
+\end{twierdzenie}
+
+\begin{proof}
+Ustalmy $\varepsilon>0$. W każdym punkcie, w którym
+$f_n(x)\to f(x)$, od pewnego miejsca
+$|f_n(x)-f(x)|<\varepsilon$. Zatem
+$\mathbf{1}_{E_{n,\varepsilon}}\to0$ prawie wszędzie.
+Ponadto $0\leq\mathbf{1}_{E_{n,\varepsilon}}\leq\mathbf{1}_X$,
+a funkcja $\mathbf{1}_X$ jest całkowalna, gdyż
+$\int_X\mathbf{1}_X\,d\mu=\mu(X)<+\infty$.
+Twierdzenie o zbieżności zdominowanej~\ref{tw:zbieznosc-zdominowana}
+daje
+\[
+  \mu(E_{n,\varepsilon})
+  =\int_X\mathbf{1}_{E_{n,\varepsilon}}\,d\mu
+  \longrightarrow0.
+\]
+\end{proof}
+
+\begin{twierdzenie}[Wybór podciągu zbieżnego prawie wszędzie]
+\label{tw:podciag-pw-ze-zbieznosci-miara}
+Jeżeli $f_n\xrightarrow{\mu}f$, to istnieje podciąg $(f_{n_k})$
+zbieżny do $f$ $\mu$-prawie wszędzie.
+\end{twierdzenie}
+
+\begin{proof}
+Wybieramy kolejno $n_1<n_2<\cdots$ tak, aby
+\[
+  \mu(\{|f_{n_k}-f|\geq2^{-k}\})<2^{-k}.
+\]
+Jest to możliwe dzięki zbieżności według miary.
+Dla $A_k=\{|f_{n_k}-f|\geq2^{-k}\}$ mamy
+\[
+  \sum_{k=1}^\infty\mu(A_k)
+  \leq\sum_{k=1}^\infty2^{-k}=1<+\infty.
+\]
+Pierwszy lemat Borela--Cantellego~\ref{lem:borel-cantelli-pierwszy}
+daje $\mu(\limsup_k A_k)=0$.
+Poza tym zbiorem każdy punkt należy tylko do skończenie wielu $A_k$,
+więc od pewnego miejsca
+$|f_{n_k}(x)-f(x)|<2^{-k}\to0$.
+\end{proof}
+
+\clearpage
+\begin{twierdzenie}[Kryterium podciągowe przy skończonej mierze]
+\label{tw:kryterium-podciagowe-zbieznosci-miara}
+Załóżmy, że $\mu(X)<+\infty$. Wtedy $f_n\xrightarrow{\mu}f$
+wtedy i tylko wtedy, gdy każdy podciąg $(f_{n_k})$ ma podciąg
+$(f_{n_{k_j}})$ zbieżny do $f$ $\mu$-prawie wszędzie.
+\end{twierdzenie}
+
+\begin{proof}
+Jeżeli $f_n\xrightarrow{\mu}f$, to każdy podciąg zbiega według
+miary do $f$ na mocy twierdzenia~\ref{tw:podciag-zbieznosci-wedlug-miary}.
+Twierdzenie~\ref{tw:podciag-pw-ze-zbieznosci-miara} pozwala wybrać
+z niego podciąg zbieżny do $f$ prawie wszędzie.
+
+Odwrotnie, przypuśćmy, że $f_n$ nie zbiega według miary do $f$.
+Istnieją wtedy $\varepsilon,\delta>0$ oraz podciąg $(f_{n_k})$
+taki, że dla każdego $k$
+\[
+  \mu(\{|f_{n_k}-f|\geq\varepsilon\})\geq\delta.
+\]
+Z założenia ma on podciąg $(f_{n_{k_j}})$ zbieżny do $f$
+prawie wszędzie. Ponieważ $\mu(X)<+\infty$,
+twierdzenie~\ref{tw:skonczona-miara-pw-implikuje-miara} daje
+$f_{n_{k_j}}\xrightarrow{\mu}f$. To przeczy powyższej dolnej
+granicy $\delta$ dla miar zbiorów błędu.
+\end{proof}
+
+Zależności między rozważanymi rodzajami zbieżności zbiera
+rysunek~\ref{fig:rodzaje-zbieznosci-schemat}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.97\textwidth]{rodzaje-zbieznosci-schemat.pdf}
+  \caption{Zależności między rodzajami zbieżności. Strzałka opisana słowem „podciąg” oznacza istnienie podciągu zbieżnego prawie wszędzie, bez założenia skończoności miary.}
+  \label{fig:rodzaje-zbieznosci-schemat}
+\end{figure}

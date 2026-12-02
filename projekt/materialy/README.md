@@ -662,3 +662,63 @@ IMG_7237–IMG_7245 i plik `Screenshot 2026-11-26 at 20.38.32.PNG`.
   mają miarę nieskończoną. Dodano krótkie uzasadnienie implikacji
   ze zbieżności jednostajnej, zaznaczonej na IMG_7245.
 - Rysunki podziałów i funkcji x/n odtworzono w osobnych źródłach TikZ.
+
+## Wykład 14 - 2026-12-03
+
+W katalogu `2026-12-03/` zachowano jedenaście oryginalnych plików HEIC
+z Pobranych: IMG_7310, IMG_7311, IMG_7312, IMG_7313, IMG_7315,
+IMG_7316, IMG_7317, IMG_7318, IMG_7319, IMG_7320 i IMG_7321.
+Oryginałów nie usunięto ani nie zmieniono. Podglądy do odczytu są
+wyłącznie w ignorowanym katalogu `build/`.
+
+- `IMG_7310.HEIC` - początek twierdzenia o jednoznaczności granicy
+  według miary prawie wszędzie i nierówność trójkąta.
+- `IMG_7311.HEIC` - dokończenie wcześniejszego argumentu z progami
+  epsilon i delta oraz uzupełnienie o mierzalności zbiorów błędu.
+  Argument ten poprzedza własności na tablicy, więc zapisano go na
+  początku wykładu jako równoważny warunek zbieżności.
+- `IMG_7312.HEIC` - pełniejszy widok początku dowodu jednoznaczności,
+  powtarzający IMG_7310.
+- `IMG_7313.HEIC` i `IMG_7315.HEIC` - koniec dowodu jednoznaczności,
+  przeliczalna suma zbiorów różnic oraz zbieżność każdego podciągu
+  według miary do tej samej granicy.
+- `IMG_7316.HEIC` - zbieżność sum i dowód przez zbiory błędu.
+- `IMG_7317.HEIC` i `IMG_7318.HEIC` - kontrprzykład dla iloczynów:
+  f_n=g_n=x+1/n na R z borelowską miarą Lebesgue'a, mimo zbieżności
+  jednostajnej czynników błąd iloczynów przekracza próg na półprostych.
+- `IMG_7319.HEIC` - definicja ciągu podstawowego według miary oraz
+  twierdzenie, że ciąg zbieżny według miary jest podstawowy.
+- `IMG_7320.HEIC` - przy skończonej mierze zbieżność prawie wszędzie
+  implikuje zbieżność według miary; istnienie podciągu zbieżnego prawie
+  wszędzie z ciągu zbieżnego według miary; kryterium podciągowe przy
+  skończonej mierze.
+- `IMG_7321.HEIC` - schemat zależności między rodzajami zbieżności.
+
+### Doprecyzowania matematyczne
+
+- Wspólnym założeniem są mierzalne funkcje rzeczywiste, aby wszystkie
+  różnice wartości były określone. Mierzalność zbiorów błędu uzasadniono
+  złożeniem z modułem i przeciwobrazem domkniętej półprostej.
+- Z końcowego fragmentu na IMG_7311 odtworzono równoważny warunek:
+  dla każdego epsilon>0 od pewnego miejsca mu(E_n,epsilon)<epsilon.
+  Pełne sformułowanie nie jest osobno widoczne na dostarczonych zdjęciach;
+  treść wynika jednoznacznie z zachowanego dowodu z epsilon i delta.
+  W przypadku epsilon=delta zachowano ostrą nierówność dzięki
+  mu(E_n,epsilon)<epsilon.
+- Powtarzające się fragmenty dowodu jednoznaczności połączono.
+  Zbiory {f!=g} rozpisano jako sumę po dodatnich progach 1/j.
+- W kontrprzykładzie iloczynów wyliczono obie półproste zbioru błędu;
+  do wniosku wystarcza już prawa półprosta pokazana na tablicy.
+- Do twierdzenia o ciągu podstawowym dopisano krótki dowód tą samą
+  nierównością trójkąta, którą stosowano wcześniej na tablicy.
+- Trzy końcowe twierdzenia na IMG_7320 są podane bez dowodów.
+  W skrypcie uzupełniono uzasadnienia przy użyciu już wprowadzonych
+  narzędzi: zbieżności zdominowanej dla wskaźników, pierwszego lematu
+  Borela-Cantellego i argumentu przez sprzeczność dla podciągów.
+  Nie dopisano nowych twierdzeń ani nowych przykładów.
+- Skończoność miary dotyczy implikacji od zbieżności prawie wszędzie
+  do zbieżności według miary i odwrotnego kierunku kryterium podciągowego.
+  Istnienie podciągu zbieżnego prawie wszędzie nie wymaga tego założenia.
+- Rysunek z przesuniętymi prostymi i schemat z IMG_7321 odtworzono
+  w dwóch osobnych plikach TikZ i PDF; drugi panel pierwszego rysunku
+  przedstawia moduł błędu wyliczonego na tablicy.

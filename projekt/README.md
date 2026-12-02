@@ -74,7 +74,8 @@ Buduj przez `kompiluj.ps1`, aby zaktualizować oba pliki.
   całkowalnej, całka po zbiorze miary zero, równość prawie wszędzie,
   przykłady miar, związek z całką Riemanna, całka a granica,
   całkowanie szeregów, lemat Fatou, zbieżność zdominowana, pierwszy
-  lemat Borela–Cantellego i zbieżność według miary (sekcje 5.1–5.13).
+  lemat Borela–Cantellego, zbieżność według miary, jej własności,
+  ciągi podstawowe i związki ze zbieżnością prawie wszędzie (sekcje 5.1–5.17).
 
 Podział obowiązuje w obu wariantach. Wykład 1 obejmuje także początek
 rozdziału 1; Wykład 2 zaczyna się przy własnościach sigma-ciał.
@@ -115,6 +116,9 @@ W powtórzonych zdjęciach tablicy przyjęto późniejsze poprawki.
 Wykład 13 obejmuje sekcje 5.10–5.13: twierdzenie o zbieżności
 zdominowanej z dowodem i przykładami, całkowanie szeregu, pierwszy
 lemat Borela–Cantellego oraz zbieżność według miary z kontrprzykładami.
+Wykład 14 obejmuje sekcje 5.14–5.17: własności zbieżności według miary,
+kontrprzykład dla iloczynów, ciągi podstawowe według miary oraz związki
+ze zbieżnością prawie wszędzie i kryterium podciągowe.
 
 ## Podział na wykłady
 

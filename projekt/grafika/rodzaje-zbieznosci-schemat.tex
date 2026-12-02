@@ -1,0 +1,21 @@
+\documentclass[tikz,border=9pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[OT4,plmath]{polski}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\large,
+  box/.style={draw,rectangle,minimum width=3.0cm,minimum height=1.15cm,align=center}]
+  \node[box] (u) at (0,0) {Jednostajna\\$f_n\rightrightarrows f$};
+  \node[box] (p) at (4.6,0) {Punktowa\\$f_n(x)\to f(x)$};
+  \node[box] (a) at (9.2,0) {Prawie wszędzie\\$f_n\to f$ $\mu$-p.w.};
+  \node[box] (m) at (9.2,-3.15) {Według miary\\$f_n\xrightarrow{\mu}f$};
+  \draw[->,thick] (u) -- (p);
+  \draw[->,thick] (p) -- (a);
+  \draw[->,thick] (a.south east) -- (m.north east)
+    node[midway,right] {$\mu(X)<\infty$};
+  \draw[->,thick,dashed] (m.north west) -- (a.south west)
+    node[midway,left,align=right] {podciąg};
+  \draw[->,thick] (u.south) |- (m.west);
+\end{tikzpicture}
+\end{document}
