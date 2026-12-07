@@ -733,7 +733,7 @@ Nowe fotografie powtarzają sformułowania trzech twierdzeń z końca
 wykładu 14, ale dostarczają ich dowodów i pomocniczego faktu z analizy.
 Sformułowań nie powielono. Zgodnie z poleceniem użytkownika nową część
 oznaczono jako wykład 15; zaczyna się ona od dowodu twierdzenia 5.11
-i kontynuuje sekcję 5.17, bez resetowania numeracji.
+i kontynuuje podpunkt 5.13.5, bez resetowania numeracji.
 
 - `IMG_7332.jpeg` - implikacja od zbieżności prawie wszędzie do
   zbieżności według miary przy skończonej mierze. Dowód nierówności

@@ -75,7 +75,11 @@ Buduj przez `kompiluj.ps1`, aby zaktualizować oba pliki.
   przykłady miar, związek z całką Riemanna, całka a granica,
   całkowanie szeregów, lemat Fatou, zbieżność zdominowana, pierwszy
   lemat Borela–Cantellego, zbieżność według miary, jej własności,
-  ciągi podstawowe i związki ze zbieżnością prawie wszędzie (sekcje 5.1–5.17).
+  ciągi podstawowe i związki ze zbieżnością prawie wszędzie (sekcje 5.1–5.13).
+  Zbieżność ciągów funkcji według miary tworzy podrozdział 5.13
+  z pięcioma podpunktami 5.13.1–5.13.5 widocznymi w spisie treści:
+  rodzaje zbieżności, definicja i przykłady; własności; kontrprzykład
+  dla iloczynów; ciągi podstawowe; zbieżność prawie wszędzie i według miary.
 
 Podział obowiązuje w obu wariantach. Wykład 1 obejmuje także początek
 rozdziału 1; Wykład 2 zaczyna się przy własnościach sigma-ciał.
@@ -113,13 +117,13 @@ Wykład 12 obejmuje sekcje 5.6–5.9: całkę a granicę, dowód twierdzenia
 o zbieżności monotonicznej, całkowanie szeregów funkcji nieujemnych,
 zamianę kolejności sumowania i lemat Fatou z przykładami.
 W powtórzonych zdjęciach tablicy przyjęto późniejsze poprawki.
-Wykład 13 obejmuje sekcje 5.10–5.13: twierdzenie o zbieżności
+Wykład 13 obejmuje sekcje 5.10–5.12 oraz podpunkt 5.13.1: twierdzenie o zbieżności
 zdominowanej z dowodem i przykładami, całkowanie szeregu, pierwszy
 lemat Borela–Cantellego oraz zbieżność według miary z kontrprzykładami.
-Wykład 14 obejmuje sekcje 5.14–5.17: własności zbieżności według miary,
+Wykład 14 obejmuje podpunkty 5.13.2–5.13.5: własności zbieżności według miary,
 kontrprzykład dla iloczynów, ciągi podstawowe według miary oraz związki
 ze zbieżnością prawie wszędzie i kryterium podciągowe.
-Wykład 15 kontynuuje sekcję 5.17 dowodami trzech ostatnich twierdzeń
+Wykład 15 kontynuuje podpunkt 5.13.5 dowodami trzech ostatnich twierdzeń
 z tablicy: przez lemat Fatou dla wskaźników dopełnień, oszacowanie
 ogonów szeregu geometrycznego i kryterium podciągowe dla ciągu liczb.
 Sformułowania twierdzeń pozostają w wykładzie 14 i nie są powtarzane.

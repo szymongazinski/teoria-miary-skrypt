@@ -50,10 +50,16 @@ Nie przenoś ponownie katalogu głównego repozytorium do folderu `projekt/`.
 - Nie przywracaj usuniętych znaczników „Limbo” ani ich wpisów w spisie treści.
 - Wykład 14 kończy się sformułowaniami twierdzeń 5.11-5.13 i schematem
   zależności z IMG_7321. Wykład 15 zaczyna się od ich dowodów z
-  IMG_7332-IMG_7337 i kontynuuje sekcję 5.17. Zachowuj dowody z tablicy:
+  IMG_7332-IMG_7337 i kontynuuje podpunkt 5.13.5. Zachowuj dowody z tablicy:
   lemat Fatou dla wskaźników dopełnień, bezpośrednie oszacowanie ogonów
   szeregu i pomocniczy fakt o podciągach ciągu liczbowego. Nie powtarzaj
   sformułowań twierdzeń na początku wykładu 15.
+- Zbieżność według miary tworzy jeden podrozdział 5.13 „Zbieżność ciągów
+  funkcji według miary” z pięcioma podpunktami 5.13.1-5.13.5: rodzaje
+  zbieżności, definicja i przykłady; własności; kontrprzykład dla iloczynów;
+  ciągi podstawowe; związki ze zbieżnością prawie wszędzie wraz z dowodami.
+  Podpunkty pokazuj także w spisie treści. Granice wykładów pozostają
+  niezależne od tego podziału, a liczniki elementów są ciągłe w rozdziale 5.
 - Zachowuj PL Roman 12 pt, klasyczny skład oraz czarne, klikalne odnośniki.
 - Stosuj `\pagestyle{plain}`: numery stron wyśrodkowane na dole,
   bez nagłówków z nazwami rozdziałów.
