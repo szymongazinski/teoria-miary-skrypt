@@ -712,13 +712,54 @@ wyłącznie w ignorowanym katalogu `build/`.
 - Do twierdzenia o ciągu podstawowym dopisano krótki dowód tą samą
   nierównością trójkąta, którą stosowano wcześniej na tablicy.
 - Trzy końcowe twierdzenia na IMG_7320 są podane bez dowodów.
-  W skrypcie uzupełniono uzasadnienia przy użyciu już wprowadzonych
-  narzędzi: zbieżności zdominowanej dla wskaźników, pierwszego lematu
-  Borela-Cantellego i argumentu przez sprzeczność dla podciągów.
-  Nie dopisano nowych twierdzeń ani nowych przykładów.
+  Początkowo uzupełniono je redakcyjnymi dowodami. Po otrzymaniu
+  IMG_7332-IMG_7337 zastąpiono te uzasadnienia dowodami z tablicy,
+  umieszczonymi w wykładzie 15. Sformułowania twierdzeń i schemat
+  zależności pozostają w wykładzie 14, zgodnie z kolejnością materiałów.
 - Skończoność miary dotyczy implikacji od zbieżności prawie wszędzie
   do zbieżności według miary i odwrotnego kierunku kryterium podciągowego.
   Istnienie podciągu zbieżnego prawie wszędzie nie wymaga tego założenia.
 - Rysunek z przesuniętymi prostymi i schemat z IMG_7321 odtworzono
   w dwóch osobnych plikach TikZ i PDF; drugi panel pierwszego rysunku
   przedstawia moduł błędu wyliczonego na tablicy.
+
+## Wykład 15 - 2026-12-07
+
+W katalogu `2026-12-07/` zachowano sześć oryginalnych zdjęć JPEG:
+IMG_7332-IMG_7337. Pliki źródłowe w katalogu tymczasowym pozostawiono
+bez zmian.
+
+Nowe fotografie powtarzają sformułowania trzech twierdzeń z końca
+wykładu 14, ale dostarczają ich dowodów i pomocniczego faktu z analizy.
+Sformułowań nie powielono. Zgodnie z poleceniem użytkownika nową część
+oznaczono jako wykład 15; zaczyna się ona od dowodu twierdzenia 5.11
+i kontynuuje sekcję 5.17, bez resetowania numeracji.
+
+- `IMG_7332.jpeg` - implikacja od zbieżności prawie wszędzie do
+  zbieżności według miary przy skończonej mierze. Dowód nierówności
+  limsup mu(E_n) <= mu(limsup E_n) z lematu Fatou zastosowanego
+  do wskaźników dopełnień.
+- `IMG_7333.jpeg` - górna granica zbiorów błędu jest zawarta w zbiorze
+  punktów, w których nie ma zbieżności do f; zakończenie dowodu.
+- `IMG_7334.jpeg` - wybór rosnących indeksów N_k i zbiorów błędu
+  E_n,k z progiem 2^(-k), których miary są mniejsze od 2^(-k).
+- `IMG_7335.jpeg` - zawieranie zbioru punktów bez zbieżności w limsup
+  E_N_k,k oraz bezpośrednie oszacowanie przez ogony szeregu
+  geometrycznego, dające zbieżność podciągu prawie wszędzie.
+- `IMG_7336.jpeg` - kryterium podciągowe zbieżności według miary
+  przy skończonej mierze oraz pomocnicze kryterium dla ciągów liczbowych.
+- `IMG_7337.jpeg` - zakończenie dowodu faktu liczbowego i dowód
+  kryterium dla funkcji przez ciąg liczb a_n = mu({|f_n-f|>=epsilon}).
+
+### Doprecyzowania matematyczne
+
+- W pierwszym dowodzie jawnie zapisano tożsamość dla dopełnienia
+  limsup oraz miejsce użycia mu(X)<infinity przy odejmowaniu miar.
+- W drugim dowodzie indeksy N_k są ściśle rosnące. Oszacowanie przez
+  sumę od k=m do nieskończoności zapisano dla każdego m, a następnie
+  przeprowadzono granicę m->infinity, tak jak na tablicy.
+- Zachowano pomocniczy fakt z analizy i użycie go w ostatnim dowodzie.
+  Skończoność miary zapewnia, że liczby a_n są rzeczywiste.
+- Usunięto wcześniejsze redakcyjne dowody przez zbieżność zdominowaną,
+  nazwany lemat Borela-Cantellego i bezpośredni argument z podciągiem
+  zbiorów o mierze ograniczonej od dołu. Nie dodano nowych przykładów.

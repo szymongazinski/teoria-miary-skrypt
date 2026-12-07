@@ -232,48 +232,12 @@ Jeżeli $\mu(X)<+\infty$ oraz $f_n\to f$ $\mu$-prawie wszędzie,
 to $f_n\xrightarrow{\mu}f$.
 \end{twierdzenie}
 
-\begin{proof}
-Ustalmy $\varepsilon>0$. W każdym punkcie, w którym
-$f_n(x)\to f(x)$, od pewnego miejsca
-$|f_n(x)-f(x)|<\varepsilon$. Zatem
-$\mathbf{1}_{E_{n,\varepsilon}}\to0$ prawie wszędzie.
-Ponadto $0\leq\mathbf{1}_{E_{n,\varepsilon}}\leq\mathbf{1}_X$,
-a funkcja $\mathbf{1}_X$ jest całkowalna, gdyż
-$\int_X\mathbf{1}_X\,d\mu=\mu(X)<+\infty$.
-Twierdzenie o zbieżności zdominowanej~\ref{tw:zbieznosc-zdominowana}
-daje
-\[
-  \mu(E_{n,\varepsilon})
-  =\int_X\mathbf{1}_{E_{n,\varepsilon}}\,d\mu
-  \longrightarrow0.
-\]
-\end{proof}
-
 \begin{twierdzenie}[Wybór podciągu zbieżnego prawie wszędzie]
 \label{tw:podciag-pw-ze-zbieznosci-miara}
 Jeżeli $f_n\xrightarrow{\mu}f$, to istnieje podciąg $(f_{n_k})$
 zbieżny do $f$ $\mu$-prawie wszędzie.
 \end{twierdzenie}
 
-\begin{proof}
-Wybieramy kolejno $n_1<n_2<\cdots$ tak, aby
-\[
-  \mu(\{|f_{n_k}-f|\geq2^{-k}\})<2^{-k}.
-\]
-Jest to możliwe dzięki zbieżności według miary.
-Dla $A_k=\{|f_{n_k}-f|\geq2^{-k}\}$ mamy
-\[
-  \sum_{k=1}^\infty\mu(A_k)
-  \leq\sum_{k=1}^\infty2^{-k}=1<+\infty.
-\]
-Pierwszy lemat Borela--Cantellego~\ref{lem:borel-cantelli-pierwszy}
-daje $\mu(\limsup_k A_k)=0$.
-Poza tym zbiorem każdy punkt należy tylko do skończenie wielu $A_k$,
-więc od pewnego miejsca
-$|f_{n_k}(x)-f(x)|<2^{-k}\to0$.
-\end{proof}
-
-\clearpage
 \begin{twierdzenie}[Kryterium podciągowe przy skończonej mierze]
 \label{tw:kryterium-podciagowe-zbieznosci-miara}
 Załóżmy, że $\mu(X)<+\infty$. Wtedy $f_n\xrightarrow{\mu}f$
@@ -281,24 +245,7 @@ wtedy i tylko wtedy, gdy każdy podciąg $(f_{n_k})$ ma podciąg
 $(f_{n_{k_j}})$ zbieżny do $f$ $\mu$-prawie wszędzie.
 \end{twierdzenie}
 
-\begin{proof}
-Jeżeli $f_n\xrightarrow{\mu}f$, to każdy podciąg zbiega według
-miary do $f$ na mocy twierdzenia~\ref{tw:podciag-zbieznosci-wedlug-miary}.
-Twierdzenie~\ref{tw:podciag-pw-ze-zbieznosci-miara} pozwala wybrać
-z niego podciąg zbieżny do $f$ prawie wszędzie.
-
-Odwrotnie, przypuśćmy, że $f_n$ nie zbiega według miary do $f$.
-Istnieją wtedy $\varepsilon,\delta>0$ oraz podciąg $(f_{n_k})$
-taki, że dla każdego $k$
-\[
-  \mu(\{|f_{n_k}-f|\geq\varepsilon\})\geq\delta.
-\]
-Z założenia ma on podciąg $(f_{n_{k_j}})$ zbieżny do $f$
-prawie wszędzie. Ponieważ $\mu(X)<+\infty$,
-twierdzenie~\ref{tw:skonczona-miara-pw-implikuje-miara} daje
-$f_{n_{k_j}}\xrightarrow{\mu}f$. To przeczy powyższej dolnej
-granicy $\delta$ dla miar zbiorów błędu.
-\end{proof}
+Dowody tych trzech twierdzeń podajemy poniżej.
 
 Zależności między rozważanymi rodzajami zbieżności zbiera
 rysunek~\ref{fig:rodzaje-zbieznosci-schemat}.

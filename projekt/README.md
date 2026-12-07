@@ -119,6 +119,10 @@ lemat Borela–Cantellego oraz zbieżność według miary z kontrprzykładami.
 Wykład 14 obejmuje sekcje 5.14–5.17: własności zbieżności według miary,
 kontrprzykład dla iloczynów, ciągi podstawowe według miary oraz związki
 ze zbieżnością prawie wszędzie i kryterium podciągowe.
+Wykład 15 kontynuuje sekcję 5.17 dowodami trzech ostatnich twierdzeń
+z tablicy: przez lemat Fatou dla wskaźników dopełnień, oszacowanie
+ogonów szeregu geometrycznego i kryterium podciągowe dla ciągu liczb.
+Sformułowania twierdzeń pozostają w wykładzie 14 i nie są powtarzane.
 
 ## Podział na wykłady
 

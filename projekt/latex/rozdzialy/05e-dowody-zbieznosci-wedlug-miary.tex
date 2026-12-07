@@ -1,0 +1,138 @@
+\clearpage
+\poczatekwykladu{15}
+
+\subsection*{Dowody twierdzeń o zbieżności}
+
+\begin{proof}[Dowód twierdzenia~\ref{tw:skonczona-miara-pw-implikuje-miara}]
+Ustalmy $\varepsilon>0$ i przypomnijmy oznaczenie
+$E_{n,\varepsilon}=\{x:|f_n(x)-f(x)|\geq\varepsilon\}$.
+Najpierw pokażemy nierówność
+\begin{equation}
+  \limsup_{n\to\infty}\mu(E_{n,\varepsilon})
+  \leq\mu\left(\limsup_{n\to\infty}E_{n,\varepsilon}\right).
+  \label{eq:odwrotne-fatou-dla-zbiorow}
+\end{equation}
+Wynika ona z lematu Fatou~\ref{lem:fatou} zastosowanego do
+nieujemnych funkcji $h_n=\mathbf{1}_{E_{n,\varepsilon}^{\,c}}$.
+Ponieważ
+$\liminf_n h_n=\mathbf{1}_{\liminf_n E_{n,\varepsilon}^{\,c}}$,
+otrzymujemy
+\begin{align*}
+  \mu\left(\liminf_{n\to\infty}E_{n,\varepsilon}^{\,c}\right)
+  &=\int_X\liminf_{n\to\infty}h_n\,d\mu\\
+  &\leq\liminf_{n\to\infty}\int_X h_n\,d\mu
+   =\liminf_{n\to\infty}\mu(E_{n,\varepsilon}^{\,c}).
+\end{align*}
+Korzystając z tożsamości
+$(\limsup_n E_{n,\varepsilon})^c
+=\liminf_n E_{n,\varepsilon}^{\,c}$ oraz ze skończoności $\mu(X)$,
+dostajemy
+\begin{align*}
+  \mu\left(\limsup_{n\to\infty}E_{n,\varepsilon}\right)
+  &=\mu(X)-\mu\left(\liminf_{n\to\infty}
+                   E_{n,\varepsilon}^{\,c}\right)\\
+  &\geq\mu(X)-\liminf_{n\to\infty}
+                  \mu(E_{n,\varepsilon}^{\,c})\\
+  &=\limsup_{n\to\infty}\mu(E_{n,\varepsilon}).
+\end{align*}
+
+Zbiór $\limsup_n E_{n,\varepsilon}$ składa się z punktów $x$,
+dla których $|f_n(x)-f(x)|\geq\varepsilon$ dla nieskończenie
+wielu $n$. Zatem
+\[
+  \limsup_{n\to\infty}E_{n,\varepsilon}
+  \subseteq\{x:f_n(x)\text{ nie zbiega do }f(x)\}.
+\]
+Z założenia zbiór po prawej stronie ma miarę zero.
+Nierówność~\eqref{eq:odwrotne-fatou-dla-zbiorow} daje więc
+\[
+  0\leq\liminf_{n\to\infty}\mu(E_{n,\varepsilon})
+  \leq\limsup_{n\to\infty}\mu(E_{n,\varepsilon})\leq0.
+\]
+Stąd $\mu(E_{n,\varepsilon})\to0$ dla każdego $\varepsilon>0$,
+czyli $f_n\xrightarrow{\mu}f$.
+\end{proof}
+
+\begin{proof}[Dowód twierdzenia~\ref{tw:podciag-pw-ze-zbieznosci-miara}]
+Dla $n,k\in\N$, $k\geq1$, oznaczmy
+\[
+  E_{n,k}=\{x:|f_n(x)-f(x)|\geq2^{-k}\}.
+\]
+Ze zbieżności według miary wynika, że dla każdego $k$ istnieje
+$N_k$ takie, że
+\[
+  n\geq N_k\quad\Longrightarrow\quad\mu(E_{n,k})<2^{-k}.
+\]
+Zwiększając kolejno te indeksy w razie potrzeby, możemy założyć,
+że $N_1<N_2<\cdots$. Pokażemy, że $f_{N_k}\to f$
+$\mu$-prawie wszędzie.
+
+Jeżeli $x$ należy tylko do skończenie wielu zbiorów $E_{N_k,k}$,
+to istnieje $k_0$ takie, że dla $k\geq k_0$
+\[
+  |f_{N_k}(x)-f(x)|<2^{-k}.
+\]
+Wtedy $f_{N_k}(x)\to f(x)$. Wobec tego
+\[
+  \{x:f_{N_k}(x)\text{ nie zbiega do }f(x)\}
+  \subseteq\limsup_{k\to\infty}E_{N_k,k}.
+\]
+Dla każdego $m\geq1$ mamy zaś
+\begin{align*}
+  \mu\left(\limsup_{k\to\infty}E_{N_k,k}\right)
+  &\leq\mu\left(\bigcup_{k=m}^\infty E_{N_k,k}\right)\\
+  &\leq\sum_{k=m}^\infty\mu(E_{N_k,k})
+   \leq\sum_{k=m}^\infty2^{-k}
+   =2^{1-m}.
+\end{align*}
+Przechodząc z $m$ do nieskończoności, otrzymujemy miarę zero,
+a więc żądaną zbieżność prawie wszędzie.
+\end{proof}
+
+Przed dowodem kryterium podciągowego przypomnimy fakt z analizy.
+
+\begin{fakt}[Kryterium podciągowe dla ciągu liczbowego]
+\label{fakt:kryterium-podciagowe-ciagu-liczbowego}
+Niech $a_n,a\in\R$. Ciąg $(a_n)$ zbiega do $a$ wtedy i tylko wtedy,
+gdy każdy jego podciąg ma podciąg zbieżny do $a$.
+\end{fakt}
+
+\begin{proof}
+Jeżeli $a_n\to a$, to każdy podciąg również zbiega do $a$,
+więc warunek jest spełniony.
+
+Odwrotnie, przypuśćmy, że $a_n$ nie zbiega do $a$.
+Istnieje wtedy $\delta>0$ takie, że $|a_n-a|\geq\delta$
+dla nieskończenie wielu $n$. Możemy wybrać podciąg $(a_{n_k})$,
+dla którego nierówność ta zachodzi dla każdego $k$.
+Wszystkie wyrazy każdego jego podciągu nadal są odległe od $a$
+o co najmniej $\delta$, więc żaden z tych podciągów nie może
+zbiegać do $a$. Otrzymaliśmy sprzeczność z założeniem.
+\end{proof}
+
+\begin{proof}[Dowód twierdzenia~\ref{tw:kryterium-podciagowe-zbieznosci-miara}]
+Załóżmy najpierw, że $f_n\xrightarrow{\mu}f$, i wybierzmy dowolny
+podciąg $(f_{n_k})$. Na mocy
+twierdzenia~\ref{tw:podciag-zbieznosci-wedlug-miary} również
+$f_{n_k}\xrightarrow{\mu}f$.
+Twierdzenie~\ref{tw:podciag-pw-ze-zbieznosci-miara} pozwala wybrać
+z niego podciąg zbieżny do $f$ $\mu$-prawie wszędzie.
+
+Odwrotnie, załóżmy warunek o podciągach. Ustalmy $\varepsilon>0$
+i oznaczmy
+\[
+  a_n=\mu\bigl(\{x:|f_n(x)-f(x)|\geq\varepsilon\}\bigr).
+\]
+Są to liczby rzeczywiste, gdyż $0\leq a_n\leq\mu(X)<+\infty$.
+Weźmy dowolny podciąg $(a_{n_k})$. Z założenia odpowiadający mu
+podciąg $(f_{n_k})$ ma podciąg $(f_{n_{k_j}})$ zbieżny do $f$
+$\mu$-prawie wszędzie. Ponieważ $\mu(X)<+\infty$,
+twierdzenie~\ref{tw:skonczona-miara-pw-implikuje-miara} daje
+$f_{n_{k_j}}\xrightarrow{\mu}f$, a w szczególności
+$a_{n_{k_j}}\to0$.
+
+Każdy podciąg $(a_n)$ ma zatem podciąg zbieżny do zera.
+Na mocy faktu~\ref{fakt:kryterium-podciagowe-ciagu-liczbowego}
+otrzymujemy $a_n\to0$. Z dowolności $\varepsilon>0$ wynika
+$f_n\xrightarrow{\mu}f$.
+\end{proof}

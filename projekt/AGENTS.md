@@ -48,6 +48,12 @@ Nie przenoś ponownie katalogu głównego repozytorium do folderu `projekt/`.
   „Własności całki funkcji całkowalnej”. Liczniki elementów matematycznych
   resetują się na początku rozdziału 5 zgodnie z ogólną regułą.
 - Nie przywracaj usuniętych znaczników „Limbo” ani ich wpisów w spisie treści.
+- Wykład 14 kończy się sformułowaniami twierdzeń 5.11-5.13 i schematem
+  zależności z IMG_7321. Wykład 15 zaczyna się od ich dowodów z
+  IMG_7332-IMG_7337 i kontynuuje sekcję 5.17. Zachowuj dowody z tablicy:
+  lemat Fatou dla wskaźników dopełnień, bezpośrednie oszacowanie ogonów
+  szeregu i pomocniczy fakt o podciągach ciągu liczbowego. Nie powtarzaj
+  sformułowań twierdzeń na początku wykładu 15.
 - Zachowuj PL Roman 12 pt, klasyczny skład oraz czarne, klikalne odnośniki.
 - Stosuj `\pagestyle{plain}`: numery stron wyśrodkowane na dole,
   bez nagłówków z nazwami rozdziałów.
