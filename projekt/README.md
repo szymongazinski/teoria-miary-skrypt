@@ -80,6 +80,10 @@ Buduj przez `kompiluj.ps1`, aby zaktualizować oba pliki.
   z pięcioma podpunktami 5.13.1–5.13.5 widocznymi w spisie treści:
   rodzaje zbieżności, definicja i przykłady; własności; kontrprzykład
   dla iloczynów; ciągi podstawowe; zbieżność prawie wszędzie i według miary.
+- Rozdział 6 „Przestrzenie produktowe”: prostokąty mierzalne i sigma-ciało
+  produktowe, ciało skończonych sum prostokątów, zapis rozłączny,
+  generatory produktu oraz zbiory borelowskie w przestrzeniach euklidesowych
+  (sekcje 6.1–6.4).
 
 Podział obowiązuje w obu wariantach. Wykład 1 obejmuje także początek
 rozdziału 1; Wykład 2 zaczyna się przy własnościach sigma-ciał.
@@ -127,6 +131,10 @@ Wykład 15 kontynuuje podpunkt 5.13.5 dowodami trzech ostatnich twierdzeń
 z tablicy: przez lemat Fatou dla wskaźników dopełnień, oszacowanie
 ogonów szeregu geometrycznego i kryterium podciągowe dla ciągu liczb.
 Sformułowania twierdzeń pozostają w wykładzie 14 i nie są powtarzane.
+Wykład 16 (9 grudnia) rozpoczyna rozdział 6 i obejmuje sekcje 6.1–6.4.
+Zachowano kolejność IMG_7387–IMG_7395: sformułowanie twierdzenia
+o generatorach, jego zastosowanie do zbiorów borelowskich, a następnie
+dowód twierdzenia o generatorach.
 
 ## Podział na wykłady
 

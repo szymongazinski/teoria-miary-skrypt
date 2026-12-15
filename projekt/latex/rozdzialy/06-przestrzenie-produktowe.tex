@@ -1,0 +1,327 @@
+\ifchronologia\else
+  \addtocontents{toc}{\protect\newpage}
+\fi
+\chapter{Przestrzenie produktowe}
+\label{chap:przestrzenie-produktowe}
+\poczatekwykladu{16}
+
+\section{Prostokąty mierzalne i sigma-ciało produktowe}
+\label{sec:sigma-cialo-produktowe}
+
+Niech $(X,\mathcal A,\mu)$ i $(Y,\mathcal B,\nu)$ będą
+przestrzeniami z miarą. Chcemy wyposażyć iloczyn $X\times Y$
+w odpowiednie sigma-ciało, a następnie w miarę.
+Zaczynamy od zbiorów postaci $A\times B$,
+gdzie $A\in\mathcal A$ i $B\in\mathcal B$.
+
+\begin{definicja}[Prostokąty mierzalne i sigma-ciało produktowe]
+\label{def:sigma-cialo-produktowe}
+Rodzinę \emph{prostokątów mierzalnych} oznaczamy przez
+\begin{equation}
+  \mathcal A\boxtimes\mathcal B
+  =\{A\times B:A\in\mathcal A,\ B\in\mathcal B\}
+  \subseteq\mathcal P(X\times Y).
+  \label{eq:rodzina-prostokatow-mierzalnych}
+\end{equation}
+\emph{Sigma-ciałem produktowym} w $X\times Y$ nazywamy
+\begin{equation}
+  \mathcal A\otimes\mathcal B
+  =\sigma(\mathcal A\boxtimes\mathcal B).
+  \label{eq:sigma-cialo-produktowe}
+\end{equation}
+\end{definicja}
+
+Zatem $\mathcal A\boxtimes\mathcal B$ jest rodziną samych
+prostokątów, a $\mathcal A\otimes\mathcal B$ jest sigma-ciałem
+przez nie generowanym. Schemat prostokąta pokazano po lewej
+stronie rysunku~\ref{fig:prostokat-produktowy-dopelnienie}.
+
+\section{Ciało skończonych sum prostokątów}
+\label{sec:skonczone-sumy-prostokatow}
+
+\begin{definicja}
+\label{def:cialo-sum-prostokatow}
+Oznaczmy przez $\mathcal K$ rodzinę wszystkich skończonych sum
+prostokątów mierzalnych:
+\begin{equation}
+  \mathcal K
+  =\left\{\bigcup_{i=1}^{n}(A_i\times B_i):
+    n\geq1,\ A_i\in\mathcal A,\ B_i\in\mathcal B\right\}.
+  \label{eq:cialo-sum-prostokatow}
+\end{equation}
+\end{definicja}
+
+\begin{twierdzenie}
+\label{tw:cialo-sum-prostokatow}
+Rodzina $\mathcal K$ jest ciałem zbiorów w $X\times Y$.
+\end{twierdzenie}
+
+\begin{proof}
+Po pierwsze, $\varnothing\in\mathcal K$: wystarczy wziąć
+$n=1$ oraz $A_1=B_1=\varnothing$.
+Po drugie, suma dwóch skończonych sum prostokątów jest nadal
+skończoną sumą prostokątów, więc $\mathcal K$ jest zamknięta
+na sumy skończone.
+
+Pozostaje zamkniętość na dopełnienia, brane w $X\times Y$.
+Dla jednego prostokąta zachodzi
+\begin{equation}
+  (A\times B)^c
+  =(A^c\times Y)\cup(A\times B^c)\in\mathcal K,
+  \label{eq:dopelnienie-prostokata}
+\end{equation}
+gdzie $A^c=X\setminus A$ i $B^c=Y\setminus B$.
+Istotnie,
+\begin{align*}
+  (x,y)\notin A\times B
+  &\ \Longleftrightarrow\ x\notin A\ \text{lub}\ y\notin B\\
+  &\ \Longleftrightarrow\ x\in A^c\ \text{lub}\
+                   (x\in A\ \text{i}\ y\in B^c).
+\end{align*}
+Prostokąty po prawej stronie~\eqref{eq:dopelnienie-prostokata}
+są rozłączne. Ich położenie ilustruje prawa część
+rysunku~\ref{fig:prostokat-produktowy-dopelnienie}.
+
+Aby przejść do skończonej sumy, zauważmy, że $\mathcal K$
+jest także zamknięta na skończone przekroje. Mamy bowiem
+\begin{align*}
+  &\left(\bigcup_{i=1}^{n}(A_i\times B_i)\right)
+   \cap\left(\bigcup_{j=1}^{m}(C_j\times D_j)\right)\\
+  &\qquad=\bigcup_{i=1}^{n}\bigcup_{j=1}^{m}
+       \bigl((A_i\cap C_j)\times(B_i\cap D_j)\bigr)
+       \in\mathcal K.
+\end{align*}
+Stąd, korzystając z praw de Morgana i z już wykazanej
+własności dla jednego prostokąta, otrzymujemy
+\[
+  \left(\bigcup_{i=1}^{n}(A_i\times B_i)\right)^c
+  =\bigcap_{i=1}^{n}(A_i\times B_i)^c\in\mathcal K.
+\]
+To kończy dowód.
+\end{proof}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.96\textwidth]{prostokat-produktowy-i-dopelnienie.pdf}
+  \caption{Prostokąt $A\times B$ oraz jego dopełnienie w $X\times Y$. Po prawej szary obszar to $A^c\times Y$, a zakreskowany to $A\times B^c$; te dwa zbiory są rozłączne. Rysunek jest schematem.}
+  \label{fig:prostokat-produktowy-dopelnienie}
+\end{figure}
+
+\begin{uwaga}[Generowanie przez ciało prostokątów]
+\label{uw:generowanie-przez-cialo-prostokatow}
+Zachodzi
+\begin{equation}
+  \mathcal A\otimes\mathcal B
+  =\sigma(\mathcal A\boxtimes\mathcal B)
+  =\sigma(\mathcal K)=\mathcal M(\mathcal K).
+  \label{eq:produkt-rodzina-monotoniczna}
+\end{equation}
+\end{uwaga}
+
+\begin{proof}
+Każdy prostokąt należy do $\mathcal K$, więc
+$\sigma(\mathcal A\boxtimes\mathcal B)\subseteq\sigma(\mathcal K)$.
+Z drugiej strony każdy element $\mathcal K$ jest skończoną sumą
+elementów $\mathcal A\boxtimes\mathcal B$, a zatem należy do
+$\sigma(\mathcal A\boxtimes\mathcal B)$. Daje to przeciwną inkluzję.
+Ostatnia równość wynika z twierdzenia o rodzinie monotonicznej
+generowanej przez ciało~\ref{tw:rodzina-monotoniczna}.
+\end{proof}
+
+\begin{fakt}[Rozłączny zapis skończonej sumy]
+\label{fakt:rozlaczny-zapis-sum-prostokatow}
+Każdy element $\mathcal K$ można zapisać jako skończoną sumę
+parami rozłącznych prostokątów mierzalnych.
+\end{fakt}
+
+\begin{proof}
+Niech $E=\bigcup_{i=1}^{n}(A_i\times B_i)$.
+Podzielmy $X$ na zbiory postaci
+\[
+  P_{\varepsilon}=\bigcap_{i=1}^{n}A_i^{(\varepsilon_i)},
+  \qquad \varepsilon\in\{0,1\}^{n},
+\]
+gdzie $A_i^{(1)}=A_i$ i $A_i^{(0)}=A_i^c$.
+Analogicznie podzielmy $Y$ na
+\[
+  Q_{\delta}=\bigcap_{i=1}^{n}B_i^{(\delta_i)},
+  \qquad \delta\in\{0,1\}^{n}.
+\]
+Po odrzuceniu zbiorów pustych są to skończone podziały na zbiory
+mierzalne. Prostokąty $P_{\varepsilon}\times Q_{\delta}$ są więc
+parami rozłączne. Każdy z nich albo w całości należy do $E$,
+albo jest z $E$ rozłączny: pierwszy przypadek zachodzi dokładnie
+wtedy, gdy dla pewnego $i$ mamy $\varepsilon_i=\delta_i=1$.
+Wybierając prostokąty pierwszego rodzaju, otrzymujemy żądany zapis.
+Schemat tego podziału przedstawia
+rysunek~\ref{fig:rozlaczny-podzial-prostokatow}.
+\end{proof}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.92\textwidth]{rozlaczny-podzial-prostokatow.pdf}
+  \caption{Skończona suma nakładających się prostokątów i jej podział na rozłączne komórki. Dla dowolnych zbiorów mierzalnych odpowiednikiem siatki są podziały przez przecięcia zbiorów i ich dopełnień.}
+  \label{fig:rozlaczny-podzial-prostokatow}
+\end{figure}
+
+\section{Generatory sigma-ciała produktowego}
+\label{sec:generatory-sigma-ciala-produktowego}
+
+\begin{twierdzenie}
+\label{tw:generatory-sigma-ciala-produktowego}
+Niech $\mathcal C\subseteq\mathcal P(X)$ i
+$\mathcal D\subseteq\mathcal P(Y)$ oraz niech
+$X\in\mathcal C$ i $Y\in\mathcal D$. Wtedy
+\begin{equation}
+  \sigma(\mathcal C)\otimes\sigma(\mathcal D)
+  =\sigma(\mathcal C\boxtimes\mathcal D),
+  \label{eq:generatory-sigma-ciala-produktowego}
+\end{equation}
+gdzie $\mathcal C\boxtimes\mathcal D
+=\{C\times D:C\in\mathcal C,\ D\in\mathcal D\}$.
+\end{twierdzenie}
+
+Najpierw zastosujemy to twierdzenie do zbiorów borelowskich,
+a następnie podamy jego dowód.
+
+\section{Zbiory borelowskie w wielu wymiarach}
+\label{sec:borelowskie-w-przestrzeniach-euklidesowych}
+
+\begin{definicja}
+\label{def:borelowskie-rn-prostokaty}
+Dla $n\geq1$ sigma-ciało zbiorów borelowskich w $\R^n$ określamy
+przez
+\begin{equation}
+  \mathcal B(\R^n)
+  =\sigma\bigl(\{I_1\times\cdots\times I_n:
+                  I_j\text{ jest odcinkiem w }\R\}\bigr).
+  \label{eq:borelowskie-rn-prostokaty}
+\end{equation}
+\end{definicja}
+
+Jest to wielowymiarowy odpowiednik definicji na prostej
+z~\eqref{eq:borel-odcinki}. Dla $n=2$ generatorami są prostokąty,
+a dla $n=3$ prostopadłościany, jak na
+rysunku~\ref{fig:prostokaty-borelowskie}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.88\textwidth]{prostokaty-borelowskie.pdf}
+  \caption{Iloczyny dwóch i trzech odcinków jako generatory sigma-ciał borelowskich w $\R^2$ i $\R^3$.}
+  \label{fig:prostokaty-borelowskie}
+\end{figure}
+
+\begin{wniosek}
+\label{wn:produkt-sigma-cial-borelowskich}
+Dla $m,n\geq1$, przy utożsamieniu
+$\R^{m+n}=\R^m\times\R^n$, zachodzi
+\begin{equation}
+  \mathcal B(\R^{m+n})
+  =\mathcal B(\R^m)\otimes\mathcal B(\R^n).
+  \label{eq:produkt-sigma-cial-borelowskich}
+\end{equation}
+W szczególności
+\begin{equation}
+  \mathcal B(\R^{m+n})
+  =\underbrace{\mathcal B(\R)\otimes\cdots\otimes\mathcal B(\R)}_
+              {m+n\text{ czynników}}.
+  \label{eq:borelowskie-iloczyn-jednowymiarowych}
+\end{equation}
+\end{wniosek}
+
+\begin{proof}
+Niech $\mathcal C$ będzie rodziną iloczynów $m$ zbiorów,
+z których każdy jest odcinkiem, półprostą lub całą prostą $\R$.
+Analogicznie określamy $\mathcal D$ dla $n$ współrzędnych.
+Wówczas $\R^m\in\mathcal C$ i $\R^n\in\mathcal D$ oraz
+\[
+  \sigma(\mathcal C)=\mathcal B(\R^m),
+  \qquad \sigma(\mathcal D)=\mathcal B(\R^n).
+\]
+Istotnie, dodanie półprostych i całej prostej do dopuszczalnych
+czynników nie zmienia generowanego sigma-ciała: każdy taki iloczyn
+jest przeliczalną sumą iloczynów odcinków ograniczonych,
+otrzymywanych przez obcięcie współrzędnych do $[-k,k]$.
+
+Każdy iloczyn odcinków w $\R^{m+n}$ można pogrupować jako
+\[
+  I_1\times\cdots\times I_{m+n}
+  =(I_1\times\cdots\times I_m)
+     \times(I_{m+1}\times\cdots\times I_{m+n}).
+\]
+Zatem $\sigma(\mathcal C\boxtimes\mathcal D)
+=\mathcal B(\R^{m+n})$. Korzystając z
+twierdzenia~\ref{tw:generatory-sigma-ciala-produktowego}, otrzymujemy
+\[
+  \mathcal B(\R^m)\otimes\mathcal B(\R^n)
+  =\sigma(\mathcal C\boxtimes\mathcal D)
+  =\mathcal B(\R^{m+n}).
+\]
+Powtarzając ten argument i grupując kolejno współrzędne,
+dostajemy~\eqref{eq:borelowskie-iloczyn-jednowymiarowych}.
+\end{proof}
+
+\subsection*{Dowód twierdzenia o generatorach}
+
+\begin{proof}[Dowód twierdzenia~\ref{tw:generatory-sigma-ciala-produktowego}]
+Połóżmy $\mathcal E=\sigma(\mathcal C\boxtimes\mathcal D)$.
+Ponieważ $\mathcal C\subseteq\sigma(\mathcal C)$ i
+$\mathcal D\subseteq\sigma(\mathcal D)$, od razu otrzymujemy
+\[
+  \mathcal E\subseteq\sigma(\mathcal C)\otimes\sigma(\mathcal D).
+\]
+Wykażemy przeciwną inkluzję.
+
+Ustalmy $C\in\mathcal C$ i rozważmy rodzinę
+\[
+  \mathcal R_C
+  =\{D\in\sigma(\mathcal D):C\times D\in\mathcal E\}.
+\]
+Pokażemy, że jest to sigma-ciało w $Y$.
+Mamy $\varnothing\in\mathcal R_C$, gdyż
+$C\times\varnothing=\varnothing\in\mathcal E$.
+Jeżeli $D_i\in\mathcal R_C$, to
+\[
+  C\times\bigcup_{i=1}^{\infty}D_i
+  =\bigcup_{i=1}^{\infty}(C\times D_i)\in\mathcal E,
+\]
+więc $\bigcup_iD_i\in\mathcal R_C$.
+Wreszcie dla $D\in\mathcal R_C$ zachodzi
+\[
+  C\times D^c=(C\times Y)\cap(C\times D)^c\in\mathcal E.
+\]
+Użyliśmy tu $C\times Y\in\mathcal C\boxtimes\mathcal D$
+dzięki założeniu $Y\in\mathcal D$.
+Zatem $D^c\in\mathcal R_C$.
+
+Rodzina $\mathcal R_C$ jest sigma-ciałem i zawiera $\mathcal D$,
+więc zawiera również $\sigma(\mathcal D)$. Otrzymaliśmy
+\[
+  C\times D\in\mathcal E
+  \qquad\text{dla }C\in\mathcal C,\ D\in\sigma(\mathcal D).
+\]
+
+Teraz ustalmy $D\in\sigma(\mathcal D)$ i połóżmy
+\[
+  \mathcal S_D
+  =\{C\in\sigma(\mathcal C):C\times D\in\mathcal E\}.
+\]
+Analogicznie jest to sigma-ciało w $X$.
+Zamkniętość na dopełnienia wynika tym razem z równości
+\[
+  C^c\times D=(X\times D)\cap(C\times D)^c
+\]
+oraz z faktu, że $X\times D\in\mathcal E$:
+możemy użyć wyniku pierwszego kroku, ponieważ $X\in\mathcal C$.
+Ponadto $\mathcal C\subseteq\mathcal S_D$, więc
+$\sigma(\mathcal C)\subseteq\mathcal S_D$.
+Stąd każdy prostokąt $C\times D$, gdzie
+$C\in\sigma(\mathcal C)$ i $D\in\sigma(\mathcal D)$,
+należy do $\mathcal E$. Wobec tego
+\[
+  \sigma(\mathcal C)\otimes\sigma(\mathcal D)
+  =\sigma\bigl(\sigma(\mathcal C)\boxtimes\sigma(\mathcal D)\bigr)
+  \subseteq\mathcal E.
+\]
+Obie inkluzje dają żądaną równość.
+\end{proof}

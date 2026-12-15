@@ -763,3 +763,54 @@ i kontynuuje podpunkt 5.13.5, bez resetowania numeracji.
 - Usunięto wcześniejsze redakcyjne dowody przez zbieżność zdominowaną,
   nazwany lemat Borela-Cantellego i bezpośredni argument z podciągiem
   zbiorów o mierze ograniczonej od dołu. Nie dodano nowych przykładów.
+
+## Wykład 16 - 9 grudnia 2026
+
+Materiały otrzymano 15 grudnia w archiwum `Gmail.zip`. W katalogu
+`2026-12-15/` zachowano niezmienione archiwum oraz dziewięć wypakowanych
+zdjęć IMG_7387-IMG_7395. Archiwum w Pobranych pozostawiono bez zmian.
+
+Nagłówek „Przestrzenie produktowe” na pierwszym zdjęciu rozpoczyna
+rozdział 6. Oznaczenie wykładu jest kolejne po wykładzie 15.
+Data zajęć pochodzi z wiadomości użytkownika; nie umieszczono jej w PDF-ie.
+
+- `IMG_7387.jpeg` - dwie przestrzenie z miarą, rodzina prostokątów
+  A boxtimes B i definicja sigma-ciała A otimes B. Rysunek prostokąta.
+- `IMG_7388.jpeg` - rodzina K skończonych sum prostokątów i początek
+  dowodu, że jest ciałem: zbiór pusty, sumy skończone i dopełnienia.
+- `IMG_7389.jpeg` - rozłączny zapis dopełnienia prostokąta jako
+  (A^c x Y) union (A x B^c), uzasadnienie punktowe i rysunki.
+- `IMG_7390.jpeg` - zamkniętość K na przekroje i zakończenie dowodu
+  zamkniętości na dopełnienia przez prawa de Morgana.
+- `IMG_7391.jpeg` - równości sigma(A boxtimes B)=sigma(K)=M(K)
+  oraz możliwość rozłącznego zapisu elementów K, zilustrowana podziałem.
+- `IMG_7392.jpeg` - twierdzenie o generatorach, z założeniami X in C
+  i Y in D, oraz definicja B(R^n) przez iloczyny odcinków.
+- `IMG_7393.jpeg` - równość B(R^(m+n))=B(R^m) otimes B(R^n),
+  iloczyn jednowymiarowych sigma-ciał borelowskich i dowód wniosku.
+  W generatorach uwzględniono odcinki, półproste i R.
+- `IMG_7394.jpeg` - pierwsza część dowodu twierdzenia o generatorach:
+  przy ustalonym C in C rodzina R_C jest sigma-ciałem w Y.
+- `IMG_7395.jpeg` - przejście do D in sigma(D), analogiczna rodzina S_D
+  i zakończenie dowodu przez generowanie sigma-ciała produktowego.
+
+### Doprecyzowania matematyczne
+
+- Zachowano notację boxtimes dla rodziny prostokątów i otimes dla
+  generowanego sigma-ciała. Wszystkie dopełnienia mają jawnie określoną
+  przestrzeń: X, Y lub X x Y.
+- Zapis dopełnienia z tablicy jest rozłączny. W dowodzie zamkniętości
+  K na dopełnienia najpierw wykazano jej zamkniętość na przekroje.
+- Graficzny argument o rozłącznym podziale uzupełniono uzasadnieniem
+  przez skończone podziały X i Y przecięciami czynników oraz dopełnień.
+  Działa on także dla prostokątów mierzalnych w abstrakcyjnych przestrzeniach.
+- Wyjaśniono, dlaczego dopuszczenie półprostych i R w generatorach
+  borelowskich nie zmienia generowanego sigma-ciała: obcięcie do [-k,k]
+  daje iloczyny odcinków, których suma odtwarza dany zbiór.
+- Zachowano kolejność z tablicy: twierdzenie o generatorach, definicja
+  i wniosek borelowski z dowodem, następnie dowód wcześniejszego twierdzenia.
+- W rodzinach R_C i S_D wskazano miejsca użycia Y in D oraz X in C.
+  Dowód przeciwnej inkluzji rozpoczyna się od łatwej inkluzji wynikającej
+  z zawierania rodzin generatorów.
+- Rysunki odtworzono w trzech osobnych plikach TikZ i PDF.
+  Materiały nie zawierają jeszcze konstrukcji miary produktowej.
