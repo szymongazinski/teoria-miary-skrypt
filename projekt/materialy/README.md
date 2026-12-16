@@ -732,8 +732,8 @@ bez zmian.
 Nowe fotografie powtarzają sformułowania trzech twierdzeń z końca
 wykładu 14, ale dostarczają ich dowodów i pomocniczego faktu z analizy.
 Sformułowań nie powielono. Zgodnie z poleceniem użytkownika nową część
-oznaczono jako wykład 15; zaczyna się ona od dowodu twierdzenia 5.11
-i kontynuuje podpunkt 5.13.5, bez resetowania numeracji.
+oznaczono jako wykład 15; zaczyna się ona od dowodu twierdzenia 6.5
+i kontynuuje sekcję 6.5, bez resetowania numeracji na granicy wykładów.
 
 - `IMG_7332.jpeg` - implikacja od zbieżności prawie wszędzie do
   zbieżności według miary przy skończonej mierze. Dowód nierówności
@@ -771,7 +771,8 @@ Materiały otrzymano 15 grudnia w archiwum `Gmail.zip`. W katalogu
 zdjęć IMG_7387-IMG_7395. Archiwum w Pobranych pozostawiono bez zmian.
 
 Nagłówek „Przestrzenie produktowe” na pierwszym zdjęciu rozpoczyna
-rozdział 6. Oznaczenie wykładu jest kolejne po wykładzie 15.
+rozdział 7 (po wydzieleniu zbieżności według miary do rozdziału 6).
+Oznaczenie wykładu jest kolejne po wykładzie 15.
 Data zajęć pochodzi z wiadomości użytkownika; nie umieszczono jej w PDF-ie.
 
 - `IMG_7387.jpeg` - dwie przestrzenie z miarą, rodzina prostokątów
@@ -814,3 +815,57 @@ Data zajęć pochodzi z wiadomości użytkownika; nie umieszczono jej w PDF-ie.
   z zawierania rodzin generatorów.
 - Rysunki odtworzono w trzech osobnych plikach TikZ i PDF.
   Materiały nie zawierają jeszcze konstrukcji miary produktowej.
+
+## Wykład 17 - 16 grudnia 2026
+
+W katalogu `2026-12-16/` zachowano oryginalne archiwum `Gmail (1).zip`
+oraz dziesięć wypakowanych zdjęć IMG_7476-IMG_7485. Archiwum w Pobranych
+pozostawiono bez zmian. Data zajęć pochodzi z wiadomości „z dzisiaj”.
+
+- `IMG_7476.jpeg` - przypomnienie przestrzeni mierzalnych, prostokątów,
+  sigma-ciała produktowego i ciała skończonych sum prostokątów.
+  Definicji z wykładu 16 nie powtórzono; podano odsyłacze.
+- `IMG_7477.jpeg` - definicje C_x i C^y oraz twierdzenie o mierzalności cięć.
+- `IMG_7478.jpeg` - rodzina R zbiorów o mierzalnych cięciach, zbiór pusty
+  i zamkniętość na przeliczalne sumy.
+- `IMG_7479.jpeg` - cięcia dopełnień i prostokątów oraz zawieranie
+  rodziny prostokątów w R.
+- `IMG_7480.jpeg` - zakończenie dowodu i kryterium mierzalności
+  prostokąta, następnie pytanie o odwrotną implikację dla dowolnych zbiorów.
+- `IMG_7481.jpeg` - sigma-ciało generowane przez singletony na R
+  i fragment przekątnej Delta={(x,x):x in [0,1]}; wszystkie cięcia
+  są singletonami albo zbiorami pustymi.
+- `IMG_7482.jpeg` - odwzorowanie phi(x)=(x,x) i sigma-ciało zbiorów,
+  których przeciwobrazy należą do A.
+- `IMG_7483.jpeg` - przeciwobraz prostokąta równy A intersect B,
+  zakończenie dowodu mierzalności phi i sprzeczność dla phi^(-1)(Delta)=[0,1].
+- `IMG_7484.jpeg` - istnienie i jednoznaczność miary produktowej dla
+  miar (sigma-)skończonych, jej wartość na prostokątach i intuicja pola
+  obszaru przez całkowanie długości cięć.
+- `IMG_7485.jpeg` - idea konstrukcji przez funkcje x->nu(C_x)
+  i y->mu(C^y), równość dwóch całek miar cięć.
+
+### Korekty i doprecyzowania
+
+- Na IMG_7477 w sformułowaniu twierdzenia zamieniono A i B.
+  Z definicji oraz dowodu IMG_7478-IMG_7480 wynika poprawny zapis:
+  C_x in B oraz C^y in A. Taki zapis przyjęto w skrypcie.
+- Wniosek z IMG_7480 uzupełniono założeniem niepustości A i B.
+  Przy pustym czynniku iloczyn jest pusty i mierzalny niezależnie
+  od drugiego czynnika; uzasadnienie wyjaśniono w tekście.
+- Rozwinięto argument o sigma-ciele generowanym przez singletony
+  i porównano go z wcześniejszym sigma-ciałem zbiorów przeliczalnych
+  oraz ich dopełnień. Zachowano fragment przekątnej nad [0,1].
+- Odróżniono twierdzenie o mierze produktowej od wskazanej na tablicy
+  idei konstrukcji. Nie dopisano pełnego dowodu istnienia i jednoznaczności
+  ani ogólnego twierdzenia o całkach iterowanych funkcji.
+- Do wzoru na pole między wykresami przyjęto ciągłość d i g oraz d<=g
+  na [a,b], aby zilustrowana intuicja miała precyzyjne założenia.
+- Rysunki odtworzono w trzech osobnych plikach TikZ i PDF.
+
+### Zmiana podziału na rozdziały
+
+Na dodatkowe polecenie użytkownika zbieżność ciągów funkcji według miary
+wydzielono do osobnego rozdziału 6 z pięcioma sekcjami. Przestrzenie
+produktowe tworzą odtąd rozdział 7. Granice i numery wykładów zachowano;
+numerację twierdzeń, definicji, wzorów i rysunków dostosowano do rozdziałów.

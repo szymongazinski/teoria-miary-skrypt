@@ -1,0 +1,278 @@
+\clearpage
+\poczatekwykladu{17}
+
+\section{Cięcia zbiorów}
+\label{sec:ciecia-zbiorow}
+
+Pracujemy na przestrzeniach mierzalnych $(X,\mathcal A)$ i
+$(Y,\mathcal B)$. Przypomnijmy rodzinę prostokątów mierzalnych
+$\mathcal A\boxtimes\mathcal B$, sigma-ciało produktowe
+$\mathcal A\otimes\mathcal B$ z
+definicji~\ref{def:sigma-cialo-produktowe} oraz ciało
+$\mathcal K$ skończonych sum prostokątów z
+definicji~\ref{def:cialo-sum-prostokatow}.
+
+\begin{definicja}[Cięcia zbioru]
+\label{def:ciecia-zbioru}
+Niech $C\subseteq X\times Y$. Dla ustalonego $x\in X$
+\emph{cięciem zbioru $C$ w punkcie $x$} nazywamy zbiór
+\begin{equation}
+  C_x=\{y\in Y:(x,y)\in C\}\subseteq Y.
+  \label{eq:ciecie-pionowe}
+\end{equation}
+Analogicznie dla $y\in Y$ określamy
+\begin{equation}
+  C^y=\{x\in X:(x,y)\in C\}\subseteq X.
+  \label{eq:ciecie-poziome}
+\end{equation}
+\end{definicja}
+
+Indeks dolny oznacza ustalenie pierwszej współrzędnej,
+a indeks górny ustalenie drugiej. Cięcia ilustruje
+rysunek~\ref{fig:ciecia-zbioru}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.70\textwidth]{ciecia-zbioru.pdf}
+  \caption{Pionowe i poziome cięcie zbioru $C$. Zbiór $C_x$ jest podzbiorem $Y$, a $C^y$ podzbiorem $X$; zaznaczone odcinki są ich schematycznym obrazem.}
+  \label{fig:ciecia-zbioru}
+\end{figure}
+
+\begin{twierdzenie}[Mierzalność cięć]
+\label{tw:mierzalnosc-ciec}
+Jeżeli $C\in\mathcal A\otimes\mathcal B$, to
+\[
+  C_x\in\mathcal B\quad\text{dla każdego }x\in X,
+  \qquad C^y\in\mathcal A\quad\text{dla każdego }y\in Y.
+\]
+\end{twierdzenie}
+
+\begin{proof}
+Rozważmy rodzinę
+\[
+  \mathcal R=\{C\in\mathcal A\otimes\mathcal B:
+       C_x\in\mathcal B\text{ dla każdego }x\in X,
+       \ C^y\in\mathcal A\text{ dla każdego }y\in Y\}.
+\]
+Pokażemy, że jest to sigma-ciało.
+Cięcia zbioru pustego są puste, więc $\varnothing\in\mathcal R$.
+Jeżeli $C_n\in\mathcal R$, to dla każdego $x$ i $y$
+\begin{equation}
+  \left(\bigcup_{n=1}^{\infty}C_n\right)_x
+    =\bigcup_{n=1}^{\infty}(C_n)_x,
+  \qquad
+  \left(\bigcup_{n=1}^{\infty}C_n\right)^y
+    =\bigcup_{n=1}^{\infty}C_n^y.
+  \label{eq:ciecia-sum-przeliczalnych}
+\end{equation}
+Istotnie, $y$ należy do cięcia sumy wtedy i tylko wtedy, gdy
+$(x,y)\in C_n$ dla pewnego $n$, czyli $y\in(C_n)_x$
+dla pewnego $n$. Dla cięć poziomych rozumujemy analogicznie.
+Prawe strony~\eqref{eq:ciecia-sum-przeliczalnych} należą odpowiednio
+do $\mathcal B$ i $\mathcal A$, więc $\bigcup_nC_n\in\mathcal R$.
+
+Dla dopełnienia $C^c=(X\times Y)\setminus C$ mamy
+\begin{equation}
+  (C^c)_x=Y\setminus C_x,
+  \qquad (C^c)^y=X\setminus C^y.
+  \label{eq:ciecia-dopelnienia}
+\end{equation}
+Na przykład
+\[
+  y\in(C^c)_x
+  \ \Longleftrightarrow\ (x,y)\notin C
+  \ \Longleftrightarrow\ y\notin C_x.
+\]
+Zatem $C\in\mathcal R$ implikuje $C^c\in\mathcal R$.
+Rodzina $\mathcal R$ jest więc sigma-ciałem.
+
+Pozostaje pokazać, że zawiera wszystkie prostokąty mierzalne.
+Jeżeli $A\in\mathcal A$ i $B\in\mathcal B$, to
+\begin{equation}
+  (A\times B)_x=
+  \begin{cases}B,&x\in A,\\\varnothing,&x\notin A,\end{cases}
+  \qquad
+  (A\times B)^y=
+  \begin{cases}A,&y\in B,\\\varnothing,&y\notin B.\end{cases}
+  \label{eq:ciecia-prostokata}
+\end{equation}
+Cięcia te są mierzalne. Stąd
+$\mathcal A\boxtimes\mathcal B\subseteq\mathcal R$, a ponieważ
+$\mathcal R$ jest sigma-ciałem,
+\[
+  \mathcal A\otimes\mathcal B
+  =\sigma(\mathcal A\boxtimes\mathcal B)\subseteq\mathcal R.
+\]
+Przeciwna inkluzja wynika z definicji $\mathcal R$, zatem
+$\mathcal R=\mathcal A\otimes\mathcal B$.
+\end{proof}
+
+\begin{wniosek}[Mierzalność prostokąta]
+\label{wn:mierzalnosc-prostokata-niepustego}
+Niech $A\subseteq X$ i $B\subseteq Y$ będą niepuste. Wtedy
+\begin{equation}
+  A\times B\in\mathcal A\otimes\mathcal B
+  \quad\Longleftrightarrow\quad
+  A\in\mathcal A\ \text{i}\ B\in\mathcal B.
+  \label{eq:mierzalnosc-prostokata-niepustego}
+\end{equation}
+\end{wniosek}
+
+\begin{proof}
+Implikacja od prawej do lewej wynika z definicji sigma-ciała
+produktowego. Dla przeciwnej implikacji wybierzmy $x\in A$
+i $y\in B$. Na mocy~\eqref{eq:ciecia-prostokata} mamy
+$(A\times B)_x=B$ oraz $(A\times B)^y=A$.
+Twierdzenie~\ref{tw:mierzalnosc-ciec} daje ich mierzalność.
+\end{proof}
+
+Założenie niepustości jest potrzebne: gdy jeden z czynników
+jest pusty, cały prostokąt jest pusty i mierzalny niezależnie
+od mierzalności drugiego czynnika.
+
+\section{Mierzalne cięcia a mierzalność zbioru}
+\label{sec:mierzalne-ciecia-niewystarczaja}
+
+Czy mierzalność wszystkich cięć zbioru $C\subseteq X\times Y$
+implikuje $C\in\mathcal A\otimes\mathcal B$? Ogólnie nie.
+Choć zawsze
+\[
+  C=\bigcup_{x\in X}\bigl(\{x\}\times C_x\bigr),
+\]
+suma ta może być nieprzeliczalna. Nawet gdy wszystkie występujące
+w niej prostokąty są mierzalne, nie daje to mierzalności sumy.
+
+\begin{przyklad}[Mierzalne cięcia zbioru niemierzalnego]
+\label{prz:przekatna-przeliczalne-koprzeliczalne}
+Niech $X=Y=\R$ oraz
+\begin{equation}
+  \mathcal A=\mathcal B
+  =\sigma(\{\{x\}:x\in\R\})
+  =\{E\subseteq\R:E\text{ jest przeliczalny lub }E^c
+                         \text{ jest przeliczalny}\}.
+  \label{eq:sigma-singletonow-na-r}
+\end{equation}
+Jest to sigma-ciało z~\eqref{eq:sigma-cialo-przeliczalne}.
+Równość z sigma-ciałem generowanym przez singletony wynika z tego,
+że każdy zbiór przeliczalny jest ich przeliczalną sumą,
+a dopełnienia takich zbiorów także należą do generowanego sigma-ciała.
+
+Rozważmy fragment przekątnej
+\begin{equation}
+  \Delta=\{(x,x):x\in[0,1]\}.
+  \label{eq:fragment-przekatnej}
+\end{equation}
+Wszystkie jego cięcia są mierzalne, ponieważ
+\[
+  \Delta_x=
+  \begin{cases}\{x\},&x\in[0,1],\\\varnothing,&x\notin[0,1],\end{cases}
+  \qquad
+  \Delta^y=
+  \begin{cases}\{y\},&y\in[0,1],\\\varnothing,&y\notin[0,1].\end{cases}
+\]
+Mimo to $\Delta\notin\mathcal A\otimes\mathcal A$.
+Rysunek~\ref{fig:przekatna-i-przeciwobraz} ilustruje ten przykład
+i użyty poniżej przeciwobraz prostokąta.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{przekatna-i-przeciwobraz-prostokata.pdf}
+  \caption{Cięcia fragmentu przekątnej $\Delta$ są jednopunktowe albo puste. Po prawej: $\varphi^{-1}(A\times B)=A\cap B$, schemat dla odcinków.}
+  \label{fig:przekatna-i-przeciwobraz}
+\end{figure}
+
+Aby wykazać niemierzalność, określamy
+$\varphi\colon\R\to\R^2$, $\varphi(x)=(x,x)$.
+Pokażemy, że
+\[
+  C\in\mathcal A\otimes\mathcal A
+  \quad\Longrightarrow\quad\varphi^{-1}(C)\in\mathcal A.
+\]
+Rozważmy rodzinę
+\[
+  \mathcal S=\{C\in\mathcal A\otimes\mathcal A:
+                       \varphi^{-1}(C)\in\mathcal A\}.
+\]
+Jest ona sigma-ciałem: przeciwobraz zbioru pustego jest pusty,
+a ponadto
+\[
+  \varphi^{-1}\left(\bigcup_n C_n\right)
+    =\bigcup_n\varphi^{-1}(C_n),
+  \qquad
+  \varphi^{-1}(C^c)=\R\setminus\varphi^{-1}(C).
+\]
+Dla prostokąta $A\times B$, gdzie $A,B\in\mathcal A$, zachodzi
+\begin{equation}
+  \varphi^{-1}(A\times B)
+  =\{x:(x,x)\in A\times B\}=A\cap B\in\mathcal A.
+  \label{eq:przeciwobraz-prostokata-przekatna}
+\end{equation}
+Zatem $\mathcal A\boxtimes\mathcal A\subseteq\mathcal S$,
+skąd $\mathcal A\otimes\mathcal A=\mathcal S$.
+
+Gdyby $\Delta\in\mathcal A\otimes\mathcal A$, to
+$\varphi^{-1}(\Delta)=[0,1]\in\mathcal A$.
+Jednak zarówno $[0,1]$, jak i $\R\setminus[0,1]$ są nieprzeliczalne.
+Przedział $[0,1]$ nie należy więc do $\mathcal A$.
+Otrzymana sprzeczność dowodzi tezy.
+\end{przyklad}
+
+\section{Miara produktowa}
+\label{sec:miara-produktowa}
+
+\begin{twierdzenie}[Istnienie i jednoznaczność miary produktowej]
+\label{tw:istnienie-miary-produktowej}
+Niech $(X,\mathcal A,\mu)$ i $(Y,\mathcal B,\nu)$ będą
+przestrzeniami z miarami sigma-skończonymi.
+Istnieje dokładnie jedna miara $\mu\otimes\nu$ na
+$\mathcal A\otimes\mathcal B$ taka, że
+\begin{equation}
+  (\mu\otimes\nu)(A\times B)=\mu(A)\nu(B)
+  \qquad(A\in\mathcal A,\ B\in\mathcal B).
+  \label{eq:miara-produktowa-na-prostokacie}
+\end{equation}
+\end{twierdzenie}
+
+Miarę tę nazywamy \emph{miarą produktową}.
+Twierdzenie obejmuje w szczególności miary skończone.
+W~\eqref{eq:miara-produktowa-na-prostokacie} obowiązuje
+konwencja $0\cdot(+\infty)=0$ z~\eqref{eq:zero-nieskonczonosc}.
+Schemat wartości na prostokącie pokazano na
+rysunku~\ref{fig:miara-produktowa-i-ciecia}.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.72\textwidth]{miara-produktowa-i-ciecia.pdf}
+  \caption{Miara prostokąta oraz pole obszaru jako całka z długości cięć.}
+  \label{fig:miara-produktowa-i-ciecia}
+\end{figure}
+
+\subsection*{Idea konstrukcji przez cięcia}
+
+Geometryczną intuicję daje obliczanie pola przez długości cięć.
+Dla obszaru
+\[
+  D=\{(x,y):a\leq x\leq b,\ d(x)\leq y\leq g(x)\},
+\]
+gdzie $d\leq g$ są funkcjami ciągłymi na $[a,b]$, zapisujemy
+\begin{equation}
+  |D|=\int_a^b\left(\int_{d(x)}^{g(x)}1\,dy\right)dx
+     =\int_a^b\bigl(g(x)-d(x)\bigr)\,dx.
+  \label{eq:pole-przez-dlugosci-ciec}
+\end{equation}
+Najpierw mierzymy pionowy odcinek, a następnie całkujemy jego długość.
+
+Analogiczną ideę dla $C\in\mathcal A\otimes\mathcal B$ wyrażają
+funkcje
+\[
+  L(x)=\nu(C_x),\qquad x\in X,
+  \qquad M(y)=\mu(C^y),\qquad y\in Y,
+\]
+o wartościach w $[0,+\infty]$. Wskazany na tablicy sposób
+konstruowania miary produktowej ma postać
+\begin{equation}
+  (\mu\otimes\nu)(C)
+  =\int_X\nu(C_x)\,d\mu(x)
+  =\int_Y\mu(C^y)\,d\nu(y).
+  \label{eq:idea-miary-produktowej-przez-ciecia}
+\end{equation}

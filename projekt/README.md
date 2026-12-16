@@ -74,16 +74,16 @@ Buduj przez `kompiluj.ps1`, aby zaktualizować oba pliki.
   całkowalnej, całka po zbiorze miary zero, równość prawie wszędzie,
   przykłady miar, związek z całką Riemanna, całka a granica,
   całkowanie szeregów, lemat Fatou, zbieżność zdominowana, pierwszy
-  lemat Borela–Cantellego, zbieżność według miary, jej własności,
-  ciągi podstawowe i związki ze zbieżnością prawie wszędzie (sekcje 5.1–5.13).
-  Zbieżność ciągów funkcji według miary tworzy podrozdział 5.13
-  z pięcioma podpunktami 5.13.1–5.13.5 widocznymi w spisie treści:
+  lemat Borela–Cantellego (sekcje 5.1–5.12).
+- Rozdział 6 „Zbieżność ciągów funkcji według miary” ma pięć części
+  6.1–6.5 widocznych w spisie treści:
   rodzaje zbieżności, definicja i przykłady; własności; kontrprzykład
   dla iloczynów; ciągi podstawowe; zbieżność prawie wszędzie i według miary.
-- Rozdział 6 „Przestrzenie produktowe”: prostokąty mierzalne i sigma-ciało
+- Rozdział 7 „Przestrzenie produktowe”: prostokąty mierzalne i sigma-ciało
   produktowe, ciało skończonych sum prostokątów, zapis rozłączny,
   generatory produktu oraz zbiory borelowskie w przestrzeniach euklidesowych
-  (sekcje 6.1–6.4).
+  oraz cięcia zbiorów, kontrprzykład dla odwrotnej implikacji
+  i wprowadzenie miary produktowej (sekcje 7.1–7.7).
 
 Podział obowiązuje w obu wariantach. Wykład 1 obejmuje także początek
 rozdziału 1; Wykład 2 zaczyna się przy własnościach sigma-ciał.
@@ -121,20 +121,24 @@ Wykład 12 obejmuje sekcje 5.6–5.9: całkę a granicę, dowód twierdzenia
 o zbieżności monotonicznej, całkowanie szeregów funkcji nieujemnych,
 zamianę kolejności sumowania i lemat Fatou z przykładami.
 W powtórzonych zdjęciach tablicy przyjęto późniejsze poprawki.
-Wykład 13 obejmuje sekcje 5.10–5.12 oraz podpunkt 5.13.1: twierdzenie o zbieżności
+Wykład 13 obejmuje sekcje 5.10–5.12 oraz początek rozdziału 6 (sekcja 6.1): twierdzenie o zbieżności
 zdominowanej z dowodem i przykładami, całkowanie szeregu, pierwszy
 lemat Borela–Cantellego oraz zbieżność według miary z kontrprzykładami.
-Wykład 14 obejmuje podpunkty 5.13.2–5.13.5: własności zbieżności według miary,
+Wykład 14 obejmuje sekcje 6.2–6.5: własności zbieżności według miary,
 kontrprzykład dla iloczynów, ciągi podstawowe według miary oraz związki
 ze zbieżnością prawie wszędzie i kryterium podciągowe.
-Wykład 15 kontynuuje podpunkt 5.13.5 dowodami trzech ostatnich twierdzeń
+Wykład 15 kontynuuje sekcję 6.5 dowodami trzech ostatnich twierdzeń
 z tablicy: przez lemat Fatou dla wskaźników dopełnień, oszacowanie
 ogonów szeregu geometrycznego i kryterium podciągowe dla ciągu liczb.
 Sformułowania twierdzeń pozostają w wykładzie 14 i nie są powtarzane.
-Wykład 16 (9 grudnia) rozpoczyna rozdział 6 i obejmuje sekcje 6.1–6.4.
+Wykład 16 (9 grudnia) rozpoczyna rozdział 7 i obejmuje sekcje 7.1–7.4.
 Zachowano kolejność IMG_7387–IMG_7395: sformułowanie twierdzenia
 o generatorach, jego zastosowanie do zbiorów borelowskich, a następnie
 dowód twierdzenia o generatorach.
+Wykład 17 (16 grudnia) obejmuje sekcje 7.5–7.7: cięcia i ich mierzalność,
+przykład fragmentu przekątnej w sigma-ciele zbiorów przeliczalnych
+i koprzeliczalnych, a następnie twierdzenie o mierze produktowej
+oraz ideę konstrukcji przez całkowanie miar cięć.
 
 ## Podział na wykłady
 

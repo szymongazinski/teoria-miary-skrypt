@@ -48,25 +48,34 @@ Nie przenoś ponownie katalogu głównego repozytorium do folderu `projekt/`.
   „Własności całki funkcji całkowalnej”. Liczniki elementów matematycznych
   resetują się na początku rozdziału 5 zgodnie z ogólną regułą.
 - Nie przywracaj usuniętych znaczników „Limbo” ani ich wpisów w spisie treści.
-- Wykład 14 kończy się sformułowaniami twierdzeń 5.11-5.13 i schematem
+- Wykład 14 kończy się sformułowaniami twierdzeń 6.5-6.7 i schematem
   zależności z IMG_7321. Wykład 15 zaczyna się od ich dowodów z
-  IMG_7332-IMG_7337 i kontynuuje podpunkt 5.13.5. Zachowuj dowody z tablicy:
+  IMG_7332-IMG_7337 i kontynuuje sekcję 6.5. Zachowuj dowody z tablicy:
   lemat Fatou dla wskaźników dopełnień, bezpośrednie oszacowanie ogonów
   szeregu i pomocniczy fakt o podciągach ciągu liczbowego. Nie powtarzaj
   sformułowań twierdzeń na początku wykładu 15.
-- Zbieżność według miary tworzy jeden podrozdział 5.13 „Zbieżność ciągów
-  funkcji według miary” z pięcioma podpunktami 5.13.1-5.13.5: rodzaje
+- Zbieżność według miary tworzy osobny rozdział 6 „Zbieżność ciągów
+  funkcji według miary” z pięcioma sekcjami 6.1-6.5: rodzaje
   zbieżności, definicja i przykłady; własności; kontrprzykład dla iloczynów;
   ciągi podstawowe; związki ze zbieżnością prawie wszędzie wraz z dowodami.
-  Podpunkty pokazuj także w spisie treści. Granice wykładów pozostają
-  niezależne od tego podziału, a liczniki elementów są ciągłe w rozdziale 5.
-- Wykład 16 z 9 grudnia rozpoczyna rozdział 6 „Przestrzenie produktowe”,
-  zgodnie z nagłówkiem na IMG_7387. Obejmuje sekcje 6.1-6.4. Zachowuj
+  Rozdział 5 kończy się pierwszym lematem Borela-Cantellego w sekcji 5.12.
+  Granice wykładów pozostają niezależne od granic rozdziałów. Numeracja
+  elementów matematycznych resetuje się na początku rozdziału 6 i 7.
+- Wykład 16 z 9 grudnia rozpoczyna rozdział 7 „Przestrzenie produktowe”,
+  zgodnie z nagłówkiem na IMG_7387. Obejmuje sekcje 7.1-7.4. Zachowuj
   rozróżnienie między rodziną prostokątów A boxtimes B a sigma-ciałem
   A otimes B. Materiały kończą się dowodem twierdzenia o generatorach
   z IMG_7394-IMG_7395; wcześniej jest jego zastosowanie do zbiorów
-  borelowskich. Nie dopisuj jeszcze miary produktowej ani twierdzeń
-  o całkach iterowanych bez kolejnych materiałów.
+  borelowskich. Wykład ten nie obejmuje jeszcze miary produktowej.
+- Wykład 17 z 16 grudnia kontynuuje rozdział 7 w sekcjach 7.5-7.7
+  na podstawie IMG_7476-IMG_7485. C_x jest podzbiorem Y i należy do B,
+  a C^y jest podzbiorem X i należy do A. Kryterium mierzalności
+  prostokąta w obie strony wymaga niepustych czynników.
+  Zachowuj kontrprzykład z fragmentem przekątnej nad [0,1] dla sigma-ciała
+  zbiorów przeliczalnych i koprzeliczalnych oraz dowód przez phi(x)=(x,x).
+  Na końcu jest twierdzenie o istnieniu i jednoznaczności miary produktowej
+  dla miar sigma-skończonych oraz idea konstrukcji przez miary cięć;
+  materiały nie zawierają pełnego dowodu tego twierdzenia.
 - Zachowuj PL Roman 12 pt, klasyczny skład oraz czarne, klikalne odnośniki.
 - Stosuj `\pagestyle{plain}`: numery stron wyśrodkowane na dole,
   bez nagłówków z nazwami rozdziałów.

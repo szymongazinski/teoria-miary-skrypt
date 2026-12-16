@@ -1,0 +1,32 @@
+\documentclass[tikz,border=9pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[OT4,plmath]{polski}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\large]
+  \pgfmathsetmacro{\xzero}{3.5}
+  \pgfmathsetmacro{\yzero}{1.6}
+  \pgfmathsetmacro{\ylow}{2.3-1.5*sqrt(1-(\xzero-3)^2/1.8^2)}
+  \pgfmathsetmacro{\yhigh}{2.3+1.5*sqrt(1-(\xzero-3)^2/1.8^2)}
+  \pgfmathsetmacro{\xlow}{3-1.8*sqrt(1-(\yzero-2.3)^2/1.5^2)}
+  \pgfmathsetmacro{\xhigh}{3+1.8*sqrt(1-(\yzero-2.3)^2/1.5^2)}
+  \filldraw[fill=gray!12,thick] (3,2.3) ellipse (1.8 and 1.5);
+  \node at (4.1,2.7) {$C$};
+  \draw[dashed] (\xzero,0)--(\xzero,4.1)
+    (0,\yzero)--(5.2,\yzero);
+  \draw[very thick] (\xzero,\ylow)--(\xzero,\yhigh);
+  \draw[very thick] (\xlow,\yzero)--(\xhigh,\yzero);
+  \draw[dashed] (0,\ylow)--(\xzero,\ylow)
+    (0,\yhigh)--(\xzero,\yhigh)
+    (\xlow,0)--(\xlow,\yzero) (\xhigh,0)--(\xhigh,\yzero);
+  \draw[->] (0,0)--(5.6,0) node[right] {$X$};
+  \draw[->] (0,0)--(0,4.4) node[above] {$Y$};
+  \draw[very thick,gray] (0,\ylow)--(0,\yhigh);
+  \draw[very thick,gray] (\xlow,0)--(\xhigh,0);
+  \node[left] at (0,2.6) {$C_x$};
+  \node[left] at (0,\yzero) {$y$};
+  \node[below] at (\xzero,0) {$x$};
+  \node at (2.5,-.55) {$C^y$};
+\end{tikzpicture}
+\end{document}
