@@ -81,9 +81,9 @@ Buduj przez `kompiluj.ps1`, aby zaktualizować oba pliki.
   dla iloczynów; ciągi podstawowe; zbieżność prawie wszędzie i według miary.
 - Rozdział 7 „Przestrzenie produktowe”: prostokąty mierzalne i sigma-ciało
   produktowe, ciało skończonych sum prostokątów, zapis rozłączny,
-  generatory produktu oraz zbiory borelowskie w przestrzeniach euklidesowych
-  oraz cięcia zbiorów, kontrprzykład dla odwrotnej implikacji
-  i wprowadzenie miary produktowej (sekcje 7.1–7.7).
+  generatory produktu, zbiory borelowskie w przestrzeniach euklidesowych,
+  cięcia zbiorów, konstrukcja i jednoznaczność miary produktowej,
+  cięcia funkcji oraz twierdzenia Fubiniego i Tonellego (sekcje 7.1–7.11).
 
 Podział obowiązuje w obu wariantach. Wykład 1 obejmuje także początek
 rozdziału 1; Wykład 2 zaczyna się przy własnościach sigma-ciał.
@@ -139,6 +139,10 @@ Wykład 17 (16 grudnia) obejmuje sekcje 7.5–7.7: cięcia i ich mierzalność,
 przykład fragmentu przekątnej w sigma-ciele zbiorów przeliczalnych
 i koprzeliczalnych, a następnie twierdzenie o mierze produktowej
 oraz ideę konstrukcji przez całkowanie miar cięć.
+Wykład 18 (17 grudnia) obejmuje sekcje 7.8–7.11. Dwa lematy o miarach
+cięć prowadzą do dowodu twierdzenia o mierze produktowej dla miar
+skończonych. Po przejściu do miar sigma-skończonych wprowadzono cięcia
+funkcji i sformułowano twierdzenia Fubiniego i Tonellego.
 
 ## Podział na wykłady
 

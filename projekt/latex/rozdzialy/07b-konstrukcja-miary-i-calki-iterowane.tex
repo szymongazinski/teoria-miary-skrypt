@@ -1,0 +1,332 @@
+\clearpage
+\poczatekwykladu{18}
+
+\section{Miary cięć i ich całki}
+\label{sec:miary-ciec}
+
+Przystępujemy do dowodu twierdzenia~\ref{tw:istnienie-miary-produktowej}.
+Załóżmy najpierw, że $\mu(X)<+\infty$ i $\nu(Y)<+\infty$.
+Z twierdzenia~\ref{tw:mierzalnosc-ciec} wiemy, że dla każdego
+$C\in\mathcal A\otimes\mathcal B$ możemy zmierzyć każde z jego cięć.
+Aby skorzystać ze wzoru~\eqref{eq:idea-miary-produktowej-przez-ciecia},
+musimy jeszcze wykazać, że miary cięć zależą w sposób mierzalny
+od ustalonej współrzędnej i że obie całki są równe.
+
+\begin{lemat}[Mierzalność miar cięć]
+\label{lem:mierzalnosc-miar-ciec}
+Dla każdego $C\in\mathcal A\otimes\mathcal B$ funkcje
+\[
+  X\ni x\longmapsto\nu(C_x),\qquad
+  Y\ni y\longmapsto\mu(C^y)
+\]
+są mierzalne odpowiednio względem $\mathcal A$ i $\mathcal B$.
+\end{lemat}
+
+\begin{proof}
+Rozważmy rodzinę
+\[
+  \mathcal R=\{C\in\mathcal A\otimes\mathcal B:
+    x\mapsto\nu(C_x)\text{ jest }\mathcal A\text{-mierzalna}\}.
+\]
+Wobec~\eqref{eq:produkt-rodzina-monotoniczna} wystarczy pokazać,
+że $\mathcal R$ zawiera ciało $\mathcal K$ skończonych sum prostokątów
+mierzalnych i jest rodziną monotoniczną.
+
+Jeżeli $C=A\times B\in\mathcal A\boxtimes\mathcal B$,
+to ze wzoru~\eqref{eq:ciecia-prostokata} otrzymujemy
+\begin{equation}
+  \nu(C_x)=
+  \begin{cases}
+    \nu(B),&x\in A,\\
+    0,&x\notin A
+  \end{cases}
+  =\nu(B)\mathbf{1}_A(x).
+  \label{eq:miara-ciecia-prostokata}
+\end{equation}
+Jest to funkcja mierzalna, gdyż $A\in\mathcal A$.
+Zależność miary cięcia od $x$ ilustruje rysunek~\ref{fig:miary-ciec}.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.86\textwidth]{miary-ciec.pdf}
+  \caption{Miara cięcia zbioru $C$ oraz prostokąta $A\times B$ dla $x\in A$.}
+  \label{fig:miary-ciec}
+\end{figure}
+
+Na mocy faktu~\ref{fakt:rozlaczny-zapis-sum-prostokatow}
+każdy $C\in\mathcal K$ możemy zapisać jako sumę
+$\bigsqcup_{i=1}^n(A_i\times B_i)$ parami rozłącznych prostokątów
+(por. rysunek~\ref{fig:rozlaczny-podzial-prostokatow}).
+Przy ustalonym $x$ ich cięcia też są parami rozłączne.
+Zatem
+\begin{equation}
+  \nu(C_x)
+  =\sum_{i=1}^n\nu\bigl((A_i\times B_i)_x\bigr)
+  =\sum_{i=1}^n\nu(B_i)\mathbf{1}_{A_i}(x).
+  \label{eq:miara-ciecia-sumy-prostokatow}
+\end{equation}
+Suma skończenie wielu funkcji mierzalnych jest mierzalna,
+więc $\mathcal K\subseteq\mathcal R$.
+
+Niech teraz $C_n\in\mathcal R$. Jeżeli $C_n\uparrow C$, to
+$(C_n)_x\uparrow C_x$ dla każdego $x$. Z ciągłości miary z dołu
+(fakt~\ref{fakt:ciaglosc-z-dolu}) mamy
+\[
+  \nu(C_x)=\nu\left(\bigcup_{n=1}^{\infty}(C_n)_x\right)
+          =\lim_{n\to\infty}\nu\bigl((C_n)_x\bigr).
+\]
+Jeżeli $C_n\downarrow C$, to $(C_n)_x\downarrow C_x$.
+Ponieważ $\nu(Y)<+\infty$, z ciągłości miary z góry
+(fakt~\ref{fakt:ciaglosc-z-gory}) otrzymujemy
+\[
+  \nu(C_x)=\nu\left(\bigcap_{n=1}^{\infty}(C_n)_x\right)
+          =\lim_{n\to\infty}\nu\bigl((C_n)_x\bigr).
+\]
+W obu przypadkach funkcja $x\mapsto\nu(C_x)$ jest mierzalna jako
+granica punktowa funkcji mierzalnych
+(twierdzenie~\ref{tw:kresy-granice-mierzalnych}).
+Rodzina $\mathcal R$ jest więc monotoniczna i
+\[
+  \mathcal A\otimes\mathcal B
+  =\mathcal M(\mathcal K)\subseteq\mathcal R
+  \subseteq\mathcal A\otimes\mathcal B.
+\]
+Zamieniając role obu przestrzeni, otrzymujemy mierzalność funkcji
+$y\mapsto\mu(C^y)$.
+\end{proof}
+
+\begin{lemat}[Równość całek z miar cięć]
+\label{lem:rownosc-calek-miar-ciec}
+Dla każdego $C\in\mathcal A\otimes\mathcal B$ zachodzi
+\begin{equation}
+  \int_X\nu(C_x)\,d\mu(x)=\int_Y\mu(C^y)\,d\nu(y).
+  \label{eq:rownosc-calek-miar-ciec}
+\end{equation}
+\end{lemat}
+
+\begin{proof}
+Tym razem niech $\mathcal R$ oznacza rodzinę zbiorów
+$C\in\mathcal A\otimes\mathcal B$, dla których zachodzi
+\eqref{eq:rownosc-calek-miar-ciec}. Dla prostokąta $C=A\times B$
+ze wzoru~\eqref{eq:miara-ciecia-prostokata} i jego odpowiednika
+dla cięć poziomych mamy
+\begin{align*}
+  \int_X\nu(C_x)\,d\mu(x)
+    &=\nu(B)\int_X\mathbf{1}_A\,d\mu=\nu(B)\mu(A)\\
+    &=\mu(A)\int_Y\mathbf{1}_B\,d\nu=\int_Y\mu(C^y)\,d\nu(y).
+\end{align*}
+Dla sumy parami rozłącznych prostokątów $A_i\times B_i$,
+$i=1,\ldots,n$, obie całki są więc równe
+$\sum_{i=1}^n\mu(A_i)\nu(B_i)$.
+Wynika to z~\eqref{eq:miara-ciecia-sumy-prostokatow}
+i addytywności całki. Stąd $\mathcal K\subseteq\mathcal R$.
+
+Niech $C_n\in\mathcal R$ i $C_n\uparrow C$. Miary cięć rosną
+punktowo do miar odpowiednich cięć zbioru $C$.
+Dwukrotnie stosując twierdzenie~\ref{tw:zbieznosc-monotoniczna}
+o zbieżności monotonicznej, dostajemy
+\begin{align*}
+  \int_X\nu(C_x)\,d\mu(x)
+    &=\lim_{n\to\infty}\int_X\nu\bigl((C_n)_x\bigr)\,d\mu(x)\\
+    &=\lim_{n\to\infty}\int_Y\mu\bigl((C_n)^y\bigr)\,d\nu(y)
+     =\int_Y\mu(C^y)\,d\nu(y).
+\end{align*}
+W drugiej równości skorzystaliśmy z tego, że $C_n\in\mathcal R$.
+
+Gdy $C_n\downarrow C$, miary cięć zbiegają punktowo na mocy
+ciągłości z góry. Mamy oszacowania
+\[
+  0\leq\nu\bigl((C_n)_x\bigr)\leq\nu(Y),\qquad
+  0\leq\mu\bigl((C_n)^y\bigr)\leq\mu(X).
+\]
+Obie stałe są całkowalne na odpowiednich przestrzeniach, bo
+$\mu(X)\nu(Y)<+\infty$. Ten sam rachunek jest więc uzasadniony
+przez twierdzenie o zbieżności zdominowanej~\ref{tw:zbieznosc-zdominowana}.
+Zatem $\mathcal R$ jest rodziną monotoniczną zawierającą $\mathcal K$,
+czyli $\mathcal R=\mathcal A\otimes\mathcal B$.
+\end{proof}
+
+\newpage
+\section{Konstrukcja miary produktowej}
+\label{sec:konstrukcja-miary-produktowej}
+
+\begin{proof}[Dowód twierdzenia~\ref{tw:istnienie-miary-produktowej} dla miar skończonych]
+Na mocy lematów~\ref{lem:mierzalnosc-miar-ciec}
+i~\ref{lem:rownosc-calek-miar-ciec} możemy dla
+$C\in\mathcal A\otimes\mathcal B$ położyć
+\[
+  (\mu\otimes\nu)(C)
+    =\int_X\nu(C_x)\,d\mu(x)=\int_Y\mu(C^y)\,d\nu(y).
+\]
+Wzór~\eqref{eq:miara-produktowa-na-prostokacie} otrzymaliśmy już
+w dowodzie drugiego lematu.
+
+\emph{Przeliczalna addytywność.}
+Całka jest nieujemna, a dla $C=\varnothing$
+wszystkie cięcia są puste, więc $(\mu\otimes\nu)(\varnothing)=0$.
+Niech $C_1,C_2,\ldots\in\mathcal A\otimes\mathcal B$ będą parami
+rozłączne. Dla każdego $x$ mamy
+\[
+  \left(\bigsqcup_{n=1}^{\infty} C_n\right)_x
+  =\bigsqcup_{n=1}^{\infty}(C_n)_x.
+\]
+Gdyby $y$ należał do dwóch cięć, to punkt $(x,y)$ należałby do dwóch
+zbiorów $C_n$. Z przeliczalnej addytywności $\nu$ i twierdzenia~\ref{tw:calkowanie-szeregow-nieujemnych}
+o całkowaniu szeregów funkcji nieujemnych mamy
+\begin{align*}
+  (\mu\otimes\nu)\left(\bigsqcup_{n=1}^{\infty} C_n\right)
+  &=\int_X\sum_{n=1}^{\infty}\nu\bigl((C_n)_x\bigr)\,d\mu(x)\\
+  &=\sum_{n=1}^{\infty}\int_X\nu\bigl((C_n)_x\bigr)\,d\mu(x)
+   =\sum_{n=1}^{\infty}(\mu\otimes\nu)(C_n).
+\end{align*}
+Zatem $\mu\otimes\nu$ jest miarą.
+
+\emph{Jednoznaczność.}
+Niech $m$ będzie miarą na $\mathcal A\otimes\mathcal B$ taką, że
+$m(A\times B)=\mu(A)\nu(B)$ dla każdego prostokąta mierzalnego.
+Rozważmy rodzinę
+\[
+  \mathcal R=\{C\in\mathcal A\otimes\mathcal B:
+                   m(C)=(\mu\otimes\nu)(C)\}.
+\]
+Z założenia $\mathcal A\boxtimes\mathcal B\subseteq\mathcal R$,
+a z addytywności obu miar na rozłącznych sumach prostokątów
+wynika $\mathcal K\subseteq\mathcal R$. Ponadto
+\[
+  m(X\times Y)=\mu(X)\nu(Y)=(\mu\otimes\nu)(X\times Y)<+\infty.
+\]
+Jeżeli $C_n\in\mathcal R$ oraz $C_n\uparrow C$ lub $C_n\downarrow C$,
+to z ciągłości obu miar odpowiednio z dołu lub z góry dostajemy
+\[
+  m(C)=\lim_{n\to\infty}m(C_n)
+      =\lim_{n\to\infty}(\mu\otimes\nu)(C_n)=(\mu\otimes\nu)(C).
+\]
+Zatem $\mathcal R$ jest rodziną monotoniczną i zawiera $\mathcal K$.
+Stąd $\mathcal R=\mathcal A\otimes\mathcal B$, czyli $m=\mu\otimes\nu$.
+\end{proof}
+
+\begin{proof}[Przejście do miar sigma-skończonych]
+W pokryciach z~\eqref{eq:sigma-skonczonosc} od każdego zbioru
+odejmujemy sumę poprzednich. Otrzymujemy podziały
+\[
+  X=\bigsqcup_{i=1}^{\infty}X_i,\qquad
+  Y=\bigsqcup_{j=1}^{\infty}Y_j,\qquad
+  \mu(X_i)<+\infty,\quad \nu(Y_j)<+\infty.
+\]
+Na $\mathcal A$ i $\mathcal B$ określamy miary skończone
+\[
+  \mu_i(A)=\mu(A\cap X_i),\qquad \nu_j(B)=\nu(B\cap Y_j).
+\]
+Dla każdej pary $i,j$ skonstruowaliśmy już miarę $\mu_i\otimes\nu_j$.
+Kładziemy
+\begin{equation}
+  (\mu\otimes\nu)(C)
+    =\sum_{i,j\geq1}(\mu_i\otimes\nu_j)(C),
+    \qquad C\in\mathcal A\otimes\mathcal B.
+  \label{eq:produkt-miar-sigma-skonczonych}
+\end{equation}
+Jest to miara, gdyż w sumie wyrazów nieujemnych można zamieniać
+kolejność sumowania (wniosek~\ref{wn:zamiana-kolejnosci-sum-nieujemnych}).
+Dla prostokąta mierzalnego mamy
+\begin{align*}
+  (\mu\otimes\nu)(A\times B)
+    &=\sum_{i,j\geq1}\mu(A\cap X_i)\nu(B\cap Y_j)\\
+    &=\left(\sum_{i\geq1}\mu(A\cap X_i)\right)
+      \left(\sum_{j\geq1}\nu(B\cap Y_j)\right)=\mu(A)\nu(B).
+\end{align*}
+Jeżeli miara $m$ ma na prostokątach te same wartości, to miara
+$m_{ij}(C)=m\bigl(C\cap(X_i\times Y_j)\bigr)$ na prostokącie
+$A\times B$ przyjmuje wartość $\mu_i(A)\nu_j(B)$.
+Z jednoznaczności w przypadku skończonym $m_{ij}=\mu_i\otimes\nu_j$.
+Ponieważ prostokąty $X_i\times Y_j$ tworzą rozłączny podział,
+$m=\sum_{i,j}m_{ij}=\mu\otimes\nu$.
+\end{proof}
+
+\section{Cięcia funkcji}
+\label{sec:ciecia-funkcji}
+
+Rozważmy teraz funkcje na przestrzeni
+$(X\times Y,\mathcal A\otimes\mathcal B,\mu\otimes\nu)$.
+
+\begin{definicja}[Cięcia funkcji]
+\label{def:ciecia-funkcji}
+Niech $f\colon X\times Y\to\R$. Dla ustalonego $x\in X$ i dla
+ustalonego $y\in Y$ określamy odpowiednio \emph{cięcia funkcji $f$}
+\begin{equation}
+  \begin{aligned}
+    f_x\colon Y\to\R,\qquad &f_x(y)=f(x,y),\\
+    f_y\colon X\to\R,\qquad &f_y(x)=f(x,y).
+  \end{aligned}
+  \label{eq:ciecia-funkcji}
+\end{equation}
+\end{definicja}
+
+W obu oznaczeniach indeks dolny wskazuje ustaloną zmienną
+(rysunek~\ref{fig:ciecia-funkcji}).
+Gdy $f$ jest mierzalna, każde jej cięcie jest mierzalne.
+Istotnie, dla zbioru borelowskiego $E\subseteq\R$ mamy
+\[
+  f_x^{-1}(E)=\bigl(f^{-1}(E)\bigr)_x\in\mathcal B,\qquad
+  f_y^{-1}(E)=\bigl(f^{-1}(E)\bigr)^y\in\mathcal A
+\]
+na mocy twierdzenia~\ref{tw:mierzalnosc-ciec}.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=0.88\textwidth]{ciecia-funkcji.pdf}
+  \caption{Wykresy cięć $f_x$ przy ustalonym $x$ oraz $f_y$ przy ustalonym $y$.}
+  \label{fig:ciecia-funkcji}
+\end{figure}
+
+\newpage
+\section{Twierdzenia Fubiniego i Tonellego}
+\label{sec:fubini-tonelli}
+
+Niech $(X,\mathcal A,\mu)$ i $(Y,\mathcal B,\nu)$ będą przestrzeniami
+z miarami sigma-skończonymi.
+
+\begin{twierdzenie}[Fubiniego]
+\label{tw:fubini}
+Załóżmy, że $f\colon X\times Y\to\R$ jest mierzalna względem
+$\mathcal A\otimes\mathcal B$ i całkowalna, czyli
+\begin{equation}
+  \int_{X\times Y}|f|\,d(\mu\otimes\nu)<+\infty.
+  \label{eq:zalozenie-fubiniego}
+\end{equation}
+Wtedy zachodzą następujące własności.
+\begin{enumerate}[label=\textup{(\roman*)}]
+  \item Cięcie $f_x$ jest całkowalne względem $\nu$ dla $\mu$-prawie
+    każdego $x$, a cięcie $f_y$ jest całkowalne względem $\mu$
+    dla $\nu$-prawie każdego $y$. Poza odpowiednimi mierzalnymi
+    zbiorami wyjątkowymi miary zero określamy
+    \begin{equation}
+      \varphi(x)=\int_Y f_x(y)\,d\nu(y),\qquad
+      \psi(y)=\int_X f_y(x)\,d\mu(x).
+      \label{eq:calki-ciec-funkcji}
+    \end{equation}
+    Na zbiorach wyjątkowych przyjmujemy wartość zero.
+    Tak określone funkcje $\varphi$ i $\psi$ są mierzalne
+    i całkowalne odpowiednio na $X$ i $Y$.
+  \item Całka względem miary produktowej jest równa obu całkom iterowanym
+    \begin{equation}
+      \begin{aligned}
+        \int_{X\times Y}f\,d(\mu\otimes\nu)
+          &=\int_X\underbrace{\left(\int_Y f_x(y)\,d\nu(y)\right)}
+                       _{\varphi(x)}\,d\mu(x)\\
+          &=\int_Y\underbrace{\left(\int_X f_y(x)\,d\mu(x)\right)}
+                       _{\psi(y)}\,d\nu(y).
+      \end{aligned}
+      \label{eq:calki-iterowane}
+    \end{equation}
+\end{enumerate}
+\end{twierdzenie}
+
+\begin{twierdzenie}[Tonellego]
+\label{tw:tonelli}
+Niech $f\colon X\times Y\to[0,+\infty)$ będzie mierzalna względem
+$\mathcal A\otimes\mathcal B$. Wtedy całki w~\eqref{eq:calki-ciec-funkcji}
+są określone dla każdego $x\in X$ i każdego $y\in Y$.
+Funkcje $\varphi$ i $\psi$ są mierzalne i zachodzi
+\eqref{eq:calki-iterowane}. Wszystkie trzy całki w tej równości
+mogą być równe $+\infty$.
+\end{twierdzenie}

@@ -90,3 +90,10 @@ Repozytorium wraz z okładką jest publiczne.
   o malejących wysokościach z IMG_7173 i IMG_7174.
 - `sumy-darboux.tex` - funkcje schodkowe z sum Darboux
   z IMG_7174–IMG_7176.
+
+## Wykład 18
+
+- `miary-ciec.tex` - zestawienie cięcia zbioru C z cięciem prostokąta
+  nad punktem należącym do A, według IMG_7488 i IMG_7489.
+- `ciecia-funkcji.tex` - dwa widoki powierzchni z IMG_7498. Pogrubiona
+  krzywa przedstawia wykres cięcia przy ustalonym x lub ustalonym y.

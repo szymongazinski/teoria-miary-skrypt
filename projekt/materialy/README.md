@@ -869,3 +869,48 @@ Na dodatkowe polecenie użytkownika zbieżność ciągów funkcji według miary
 wydzielono do osobnego rozdziału 6 z pięcioma sekcjami. Przestrzenie
 produktowe tworzą odtąd rozdział 7. Granice i numery wykładów zachowano;
 numerację twierdzeń, definicji, wzorów i rysunków dostosowano do rozdziałów.
+
+## Wykład 18 - 17 grudnia 2026
+
+W katalogu `2026-12-17/` znajdują się kopie trzynastu fotografii
+IMG_7488–IMG_7500 i zbudowane z tych kopii archiwum `Gmail (1).zip`.
+Przed publikacją usunięto z kopii blok EXIF zawierający dane GPS.
+Obraz pozostał bez zmian. Data zajęć pochodzi od użytkownika.
+
+- `IMG_7488.jpeg` - przypadek miar skończonych w twierdzeniu z sekcji 7.7,
+  szkic cięcia i lemat o mierzalności funkcji przypisujących cięciom
+  ich miary. Wykład zaczyna się od dowodu, bez ponownego numerowania
+  twierdzenia.
+- `IMG_7489.jpeg` i `IMG_7490.jpeg` - rodzina R, cięcie prostokąta,
+  funkcja charakterystyczna i rozłączne sumy prostokątów.
+- `IMG_7491.jpeg` i `IMG_7492.jpeg` - ciągi wstępujące i zstępujące,
+  zakończenie dowodu pierwszego lematu, następnie równość całek
+  z miar cięć i jej sprawdzenie dla prostokąta.
+- `IMG_7493.jpeg` i `IMG_7494.jpeg` - przejście do granicy w całkach
+  i konstrukcja miary produktowej na podstawie obu lematów.
+- `IMG_7495.jpeg` - miara zbioru pustego i przeliczalna addytywność
+  dzięki całkowaniu szeregu funkcji nieujemnych.
+- `IMG_7496.jpeg` i `IMG_7497.jpeg` - jednoznaczność miary produktowej
+  dla miar skończonych przez rodzinę monotoniczną.
+- `IMG_7498.jpeg` - końcówka rachunku z miarami na częściach podziału,
+  definicja cięć funkcji i rysunek przedstawiający cięcia powierzchni.
+- `IMG_7499.jpeg` i `IMG_7500.jpeg` - twierdzenia Fubiniego i Tonellego.
+  Na tych zdjęciach nie ma ich dowodów.
+
+### Doprecyzowania matematyczne
+
+- Dla ciągów malejących wykorzystano skończoność miar w obu lematach
+  i w dowodzie jednoznaczności. W drugim lemacie uzupełniono argument
+  o całkowalne funkcje stałe dominujące miary cięć.
+- U góry IMG_7498 widać jedynie iloczyn sum po i oraz j. Przejście do
+  miar sigma-skończonych w sekcji 7.9 stanowi redakcyjne odtworzenie
+  argumentu na podstawie tego fragmentu i twierdzenia z sekcji 7.7.
+  Miary na częściach podziału zapisano jako miary na całych przestrzeniach
+  przez przecięcie z X_i i Y_j. Jednoznaczność wynika z zastosowania
+  przypadku skończonego na każdym prostokącie podziału.
+- Zachowano oznaczenia f_x i f_y z dwoma dolnymi indeksami. Mierzalność
+  cięć funkcji uzasadniono przez cięcia przeciwobrazów. Szkic kwadratu
+  z przekątną na IMG_7498 nie zawiera osobnej tezy ani obliczeń.
+- W twierdzeniu Fubiniego całkowalność cięć zachodzi prawie wszędzie.
+  Na odpowiednich zbiorach wyjątkowych całki wewnętrzne dookreślono
+  zerem. W twierdzeniu Tonellego całki mogą być nieskończone.

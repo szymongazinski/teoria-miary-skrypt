@@ -1,0 +1,40 @@
+\documentclass[tikz,border=8pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[OT4,plmath]{polski}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\large,line cap=round]
+  % Ten sam punkt x w obu schematach.
+  \foreach \s in {0,7.3}{
+    \begin{scope}[xshift=\s cm]
+      \draw[->] (0,0)--(5.45,0) node[right] {$X$};
+      \draw[->] (0,0)--(0,3.55) node[above] {$Y$};
+      \node[below] at (2.8,0) {$x$};
+    \end{scope}
+  }
+  \filldraw[fill=gray!12,thick]
+    (2.8,3.05) .. controls (3.75,3.05) and (4.72,2.38) .. (4.72,1.58)
+    .. controls (4.72,.87) and (3.55,.97) .. (2.8,.72)
+    .. controls (1.62,.33) and (.62,1.14) .. (.99,1.95)
+    .. controls (1.24,2.48) and (1.7,3.05) .. cycle;
+  \draw[dashed] (0,.72)--(2.8,.72) (0,3.05)--(2.8,3.05) (2.8,0)--(2.8,.72);
+  \draw[very thick,gray] (0,.72)--(0,3.05);
+  \draw[ultra thick] (2.8,.72)--(2.8,3.05);
+  \node[left] at (0,1.88) {$C_x$};
+  \node at (1.73,1.88) {$C$};
+  \node[right] at (2.88,1.88) {$\nu(C_x)$};
+  \begin{scope}[xshift=7.3cm]
+    \filldraw[fill=gray!12,thick] (1,.72) rectangle (4.65,3.05);
+    \draw[dashed] (0,.72)--(1,.72) (0,3.05)--(1,3.05)
+      (1,0)--(1,.72) (4.65,0)--(4.65,.72) (2.8,0)--(2.8,.72);
+    \draw[very thick,gray] (0,.72)--(0,3.05) (1,0)--(4.65,0);
+    \draw[ultra thick] (2.8,.72)--(2.8,3.05);
+    \fill (2.8,0) circle (1.6pt);
+    \node[left] at (0,1.88) {$B$};
+    \node[below] at (1.75,0) {$A$};
+    \node at (1.88,1.88) {$A\times B$};
+    \node[right] at (2.88,1.88) {$\nu(B)$};
+  \end{scope}
+\end{tikzpicture}
+\end{document}

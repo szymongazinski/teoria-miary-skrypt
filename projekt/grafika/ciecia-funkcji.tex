@@ -1,0 +1,49 @@
+\documentclass[tikz,border=9pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[OT4,plmath]{polski}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[>=Stealth,font=\large,line join=round,
+  x={(4.6cm,-.8cm)},y={(-2.3cm,-1.35cm)},z={(0cm,1cm)},
+  declare function={h(\u,\v)=2.85+.30*sin(320*\u+30)+.22*cos(245*\v);},
+  siatka/.style={thin,black!36},
+  rzut/.style={dashed,black!70},
+  ciecie/.style={line width=1.5pt,line cap=round}]
+  % Oba panele przedstawiają tę samą powierzchnię.
+  \foreach \panel/\przesuniecie in {1/0,2/9}{
+    \begin{scope}[xshift=\przesuniecie cm]
+      \draw[black!45] (1,0,0)--(1,1,0)--(0,1,0);
+      \draw[->] (0,0,0)--(1.13,0,0) node[right] {$X$};
+      \draw[->] (0,0,0)--(0,1.15,0) node[left] {$Y$};
+      \draw[->] (0,0,0)--(0,0,3.75);
+      \filldraw[fill=gray!12,thick]
+        plot[domain=0:1] (\x,0,{h(\x,0)})
+        -- plot[domain=0:1] (1,\x,{h(1,\x)})
+        -- plot[domain=1:0] (\x,1,{h(\x,1)})
+        -- plot[domain=1:0] (0,\x,{h(0,\x)}) --cycle;
+      \foreach \t in {.125,.25,...,.875}{
+        \draw[siatka] plot[domain=0:1] (\t,\x,{h(\t,\x)});
+        \draw[siatka] plot[domain=0:1] (\x,\t,{h(\x,\t)});
+      }
+      \ifnum\panel=1
+        \def\xzero{.625}
+        \fill[black,opacity=.10] (\xzero,0,0)
+          -- plot[domain=0:1] (\xzero,\x,{h(\xzero,\x)}) --(\xzero,1,0)--cycle;
+        \draw[rzut] (\xzero,0,{h(\xzero,0)})--(\xzero,0,0)
+          --(\xzero,1,0)--(\xzero,1,{h(\xzero,1)});
+        \draw[ciecie] plot[domain=0:1] (\xzero,\x,{h(\xzero,\x)});
+        \fill (\xzero,0,0) circle (1.45pt) node[below=1.5pt] {$x$};
+        \node[above=1.5pt] at (\xzero,0,{h(\xzero,0)}) {$f_x$};
+      \else
+        \fill[black,opacity=.10] (0,.5,0)
+          -- plot[domain=0:1] (\x,.5,{h(\x,.5)}) --(1,.5,0)--cycle;
+        \draw[rzut] (0,.5,{h(0,.5)})--(0,.5,0)--(1,.5,0)--(1,.5,{h(1,.5)});
+        \draw[ciecie] plot[domain=0:1] (\x,.5,{h(\x,.5)});
+        \fill (0,.5,0) circle (1.45pt) node[below=1.5pt] {$y$};
+        \node[above left] at (0,.5,{h(0,.5)}) {$f_y$};
+      \fi
+    \end{scope}
+  }
+\end{tikzpicture}
+\end{document}

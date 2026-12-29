@@ -76,6 +76,14 @@ Nie przenoś ponownie katalogu głównego repozytorium do folderu `projekt/`.
   Na końcu jest twierdzenie o istnieniu i jednoznaczności miary produktowej
   dla miar sigma-skończonych oraz idea konstrukcji przez miary cięć;
   materiały nie zawierają pełnego dowodu tego twierdzenia.
+- Wykład 18 z 17 grudnia (IMG_7488–IMG_7500) obejmuje sekcje 7.8–7.11.
+  Dowód twierdzenia z sekcji 7.7 zaczyna się od dwóch lematów dla miar
+  skończonych. Zachowuj argument przez rodziny monotoniczne i rozłączne
+  sumy prostokątów. Przejście do miar sigma-skończonych odtworzono
+  z końcówki rachunku na IMG_7498. W oznaczeniach cięć funkcji f_x i f_y
+  oba indeksy są dolne. Wykład kończy się sformułowaniami twierdzeń
+  Fubiniego i Tonellego bez dowodów. W katalogu 2026-12-17 są wyłącznie
+  kopie zdjęć i archiwum bez GPS.
 - Zachowuj PL Roman 12 pt, klasyczny skład oraz czarne, klikalne odnośniki.
 - Stosuj `\pagestyle{plain}`: numery stron wyśrodkowane na dole,
   bez nagłówków z nazwami rozdziałów.
